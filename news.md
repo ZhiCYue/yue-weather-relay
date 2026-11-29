@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">11月28日 星期六</font>
+<font color="comment">11月29日 星期日</font>
 
 **国际**
-> [巴基斯坦总理与在轨巴方航天员天地通话](https://www.chinanews.com.cn/gj/2026/11-28/10739211.shtml)
-> <font color="comment">巴总理与陆军参谋长同中国空间站巴方航天员通话交流 · 中新网</font>
-> [菲律宾气象局：超强厄尔尼诺影响或滞后](https://www.chinanews.com.cn/gj/2026/11-28/10739149.shtml)
-> <font color="comment">菲气象局称厄尔尼诺影响滞后，2027年初可能达到高峰 · 中新网</font>
-> [墨西哥抗议美国在墨开通举报热线](https://www.chinanews.com.cn/gj/2026/11-28/10739125.shtml)
-> <font color="comment">墨方就美方在墨西哥境内设立举报热线提出正式抗议 · 中新网</font>
-> [非洲首个本迪布焦型埃博拉疫苗试验启动](https://www.chinanews.com.cn/gj/2026/11-28/10739108.shtml)
-> <font color="comment">mRNA疫苗临床试验在乌干达启动，为非洲首次 · 中新网</font>
-> [普京出席新型核潜艇升旗仪式](https://www.chinanews.com.cn/gj/2026/11-28/10739105.shtml)
-> <font color="comment">普京称俄将继续发展完善海军力量，出席彼尔姆号仪式 · 中新网</font>
-> [美官员称空军云计算平台遭黑客入侵](https://www.chinanews.com.cn/gj/2026/11-28/10739096.shtml)
-> <font color="comment">美空军云计算平台被黑客入侵，具体影响尚待评估 · 中新网</font>
+> [八国外长联合声明呼吁巴勒斯坦明年一季度选举](https://www.chinanews.com.cn/gj/2026/11-29/10739544.shtml)
+> <font color="comment">声明就巴勒斯坦选举时间表表态，涉及加沙战后安排 · 中新网</font>
+> [美方被曝正施压以色列落实加沙停火协议](https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml)
+> <font color="comment">报道称美方向以方施压，推动停火协议进入落实阶段 · 中新网</font>
+> [阿富汗东部一学校附近发生爆炸致10死110伤](https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml)
+> <font color="comment">爆炸发生在学校附近，伤亡人数较多，原因仍在调查 · 中新网</font>
+> [日本长崎篡改南京大屠杀展陈表述引发不满](https://www.chinanews.com.cn/gj/2026/11-28/10739447.shtml)
+> <font color="comment">当地展陈表述被改动，引发相关方面不满与质疑 · 中新网</font>
+> [也门近海被劫持货船武装人员已离开](https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml)
+> <font color="comment">英国海上贸易行动办公室通报武装人员已离船 · 中新网</font>
+> [俄罗斯堪察加半岛发生6.8级地震](https://www.chinanews.com.cn/gj/2026/11-28/10739446.shtml)
+> <font color="comment">震源深度200公里，目前尚无重大损失报告 · 中新网</font>
 
 **国内**
-> [神二十四成功发射 多领域捷报频传](https://www.chinanews.com.cn/gn/2026/11-28/10739134.shtml)
-> <font color="comment">本周神舟二十四号发射成功，能源技术攻关取得突破 · 中新网</font>
-> [外媒关注中国空间站首迎外国航天员](https://www.chinanews.com.cn/gn/2026/11-28/10739121.shtml)
-> <font color="comment">外媒称中国航天国际合作迈出新步伐，关注巴方航天员 · 中新网</font>
-> [歼-35A飞抵珠海 将首次真机展出](https://www.chinanews.com.cn/gn/2026/11-28/10739155.shtml)
-> <font color="comment">歼-35A抵达珠海，将首次以真机形式进馆展出 · 中新网</font>
-> [以能力建设弥合智能鸿沟惠及全球南方](https://www.chinanews.com.cn/gn/2026/11-28/10739224.shtml)
-> <font color="comment">呼吁加强能力建设，让智能发展红利惠及全球南方 · 中新网</font>
-> [金观平：中国AI发展非少数人盛宴](https://www.chinanews.com.cn/gn/2026/11-28/10739218.shtml)
-> <font color="comment">评论指出中国人工智能发展应普惠大众而非少数人 · 中新网</font>
-> [云南坚决打好净土保卫战](https://www.chinanews.com.cn/gn/2026/11-28/10739195.shtml)
-> <font color="comment">有色金属王国云南部署土壤污染防治，推进净土保卫战 · 中新网</font>
+> [一箭四星 长征六号丙遥三运载火箭发射成功](https://www.chinanews.com.cn/gn/2026/11-29/10739583.shtml)
+> <font color="comment">本次任务以一枚火箭将四颗卫星送入预定轨道 · 中新网</font>
+> [中国天基云技术验证双星成功发射](https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml)
+> <font color="comment">双星将在轨验证天基信息服务体系建设相关技术 · 中新网</font>
+> [2026年全国宪法宣传周活动部署开展](https://www.chinanews.com.cn/gn/2026/11-29/10739511.shtml)
+> <font color="comment">中央宣传部等部门联合部署，活动将在全国范围展开 · 中新网</font>
+> [超强厄尔尼诺影响加强 多部门部署应对](https://www.chinanews.com.cn/gn/2026/11-29/10739515.shtml)
+> <font color="comment">农业农村部等部门针对影响加强研判并部署防范措施 · 中新网</font>
+> [国台办就台湾地区九合一选举结果答记者问](https://www.chinanews.com.cn/gn/2026/11-29/10739485.shtml)
+> <font color="comment">国台办发言人就此选举结果回应媒体提问 · 中新网</font>
+> [中国维和直升机分队120名官兵获和平荣誉勋章](https://www.chinanews.com.cn/gn/2026/11-29/10739537.shtml)
+> <font color="comment">授勋表彰维和官兵在执行任务中的表现 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">11月28日 星期六</font>
+<font color="comment">11月29日 星期日</font>
 
 **河南 · 洛阳**
-> [呼南高铁洛阳黄河公铁大桥加速推进](http://henan.people.com.cn/n2/2026/1127/c351638-41762260.html)
-> <font color="comment">焦济洛平段洛阳黄河公铁大桥项目建设正加速推进 · 人民网河南</font>
-> [河南第四季度交通建设加速跑](http://www.ha.news.cn/20261127/f0cd7156e7434881bdd74cb61092e4be/c.html)
-> <font color="comment">河南第四季度交通建设项目集中提速推进 · 新华网河南</font>
-> [河南入境旅客首站服务中心郑州启用](https://www.chinanews.com.cn/gn/2026/11-27/10738706.shtml)
-> <font color="comment">河南入境旅客首站服务中心在郑州正式启用 · 中新网河南</font>
-> [河南到2030年打造更高水平中原粮仓](http://henan.people.com.cn/n2/2026/1127/c351638-41762269.html)
-> <font color="comment">河南提出到2030年建成更高水平的中原粮仓 · 人民网河南</font>
+> [郑卢空中丝路双枢纽串起全球产业链](http://henan.people.com.cn/n2/2026/1128/c351638-41763671.html)
+> <font color="comment">郑州与卢森堡双枢纽联动，带动跨境产业链协同 · 人民网河南</font>
+> [行进中国丨一河通江海 一港兴中原](http://henan.people.com.cn/n2/2026/1129/c351638-41764048.html)
+> <font color="comment">报道聚焦内河航运与港口建设对中原发展的带动 · 人民网河南</font>
+> [5G应用征集大赛落幕 河南13个项目获奖](http://www.ha.news.cn/20261129/ba90a49814994061b16c31bd02380933/c.html)
+> <font color="comment">河南多个5G应用项目在全国总决赛中获全国奖项 · 新华网河南</font>
+> [一城阅千载 在古都郑州解码文明脉络](https://www.ha.chinanews.com.cn/news/dfxw/2026/1128/72056.shtml)
+> <font color="comment">报道以郑州为样本梳理古都文明的历史脉络 · 中新网河南</font>
 
 **AI 科技**
-> [首个带跨任务空间记忆的原生基模开源](https://www.qbitai.com/2026/11/513227.html)
-> <font color="comment">该原生基模开源，可在机器人端侧直接运行 · 量子位</font>
-> [蚂蚁灵波发布LingBot-Map 2.0](https://www.qbitai.com/2026/11/513211.html)
-> <font color="comment">模型可自行修正空间记忆，提升地图绘制精度 · 量子位</font>
-> [小米汽车世界模型2.0实时渲染能力公开](https://www.ithome.com/1/033/919.htm)
-> <font color="comment">全新实景视图能力公开，不再为特斯拉FSD独有 · IT之家</font>
-> [DeepSeek APP突然更新账单引收费猜测](https://www.qbitai.com/2026/11/513305.html)
-> <font color="comment">应用更新账单信息，网友猜测是否将开始收费 · 量子位</font>
+> [谷歌DeepMind称AI自我改进推动模型能力跃升](https://www.ithome.com/1/034/132.htm)
+> <font color="comment">Gemini 4 Neon单日使用量创新高，自我改进受关注 · IT之家</font>
+> [腾讯官宣明日发布AI原生语音助手Chatterfly](https://www.ithome.com/1/034/109.htm)
+> <font color="comment">该助手主打语音交互，号称能动口绝不动手 · IT之家</font>
+> [优必选发布新一代工业人形机器人Walker S3](https://www.ithome.com/1/034/100.htm)
+> <font color="comment">官方称其更轻更快更强壮更聪明，面向工业场景 · IT之家</font>
+> [Waymo召回近4500辆Robotaxi 加州叫停高速运营](https://www.ithome.com/1/034/131.htm)
+> <font color="comment">自动驾驶车辆召回，高速运营被加州官方暂停 · IT之家</font>
 
 **今日观察**
-<font color="comment">航天国际合作与前沿AI开源同频，地方基建与交通建设提速。</font>
+<font color="comment">国际聚焦加沙停火与地区安全，国内航天与法治宣传并进，AI领域模型与机器人新品密集。</font>

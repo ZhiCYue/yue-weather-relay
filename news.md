@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">11月30日 星期一</font>
+<font color="comment">12月2日 星期三</font>
 
 **国际**
-> [阿拉斯加附近海域发生7.4级地震](https://www.chinanews.com.cn/gj/2026/11-30/10739996.shtml)
-> <font color="comment">美方已发布海啸预警，震中位于拉特群岛附近海域 · 中新网</font>
-> [巴基斯坦矿工车辆遇袭致11人死亡](https://www.chinanews.com.cn/gj/2026/11-30/10739994.shtml)
-> <font color="comment">袭击发生在西南部地区，遇难者为乘车矿工 · 中新网</font>
-> [印度交通事故致26死12伤](https://www.chinanews.com.cn/gj/2026/11-30/10740133.shtml)
-> <font color="comment">事故造成重大人员伤亡，具体原因尚待调查 · 中新网</font>
-> [日本民众抗议高市扩军政策](https://www.chinanews.com.cn/gj/2026/11-30/10740086.shtml)
-> <font color="comment">抗议者认为日本正偏离和平发展轨道 · 中新网</font>
-> [内塔尼亚胡为躲罢免向对手服软](https://www.chinanews.com.cn/gj/2026/11-30/10740000.shtml)
-> <font color="comment">提出让对手先任总理，遭对方明确拒绝 · 中新网</font>
-> [中方回应西班牙大选结果](https://www.chinanews.com.cn/gj/2026/11-30/10740111.shtml)
-> <font color="comment">表示愿推动中西全面战略伙伴关系稳定发展 · 中新网</font>
+> [俄军空袭基辅致4死32伤](https://www.chinanews.com.cn/gj/2026/12-01/10740915.shtml)
+> <font color="comment">袭击造成平民伤亡，乌方称多地基础设施受损 · 中新网</font>
+> [俄方宣布驱逐丹麦驻俄国防武官](https://www.chinanews.com.cn/gj/2026/12-01/10740970.shtml)
+> <font color="comment">俄方以对等反制回应丹麦此前驱逐俄武官 · 中新网</font>
+> [俄美继续就欧洲安全架构交换意见](https://www.chinanews.com.cn/gj/2026/12-01/10740909.shtml)
+> <font color="comment">俄总统新闻秘书称双方接触仍在进行 · 中新网</font>
+> [普京称俄首要任务是启动新投资周期](https://www.chinanews.com.cn/gj/2026/12-01/10741033.shtml)
+> <font color="comment">要求推动经济结构转型与长期投资增长 · 中新网</font>
+> [国际刑警组织设立银色通报](https://www.chinanews.com.cn/gj/2026/12-01/10740942.shtml)
+> <font color="comment">新通报机制用于全球追踪犯罪资产 · 中新网</font>
+> [巴西东北部枪击案致8死2伤](https://www.chinanews.com.cn/gj/2026/12-01/10740934.shtml)
+> <font color="comment">当地警方已介入调查，作案动机尚不明确 · 中新网</font>
 
 **国内**
-> [金正恩将访华](https://www.chinanews.com.cn/gn/2026/11-30/10740105.shtml)
-> <font color="comment">朝鲜劳动党总书记、国务委员长金正恩将对中国进行访问 · 中新网</font>
-> [习近平谈互联网阵地建设](https://www.chinanews.com.cn/gn/2026/11-30/10740089.shtml)
-> <font color="comment">强调使互联网成为思想引领、道德培育、文化传承的重要阵地 · 中新网</font>
-> [中国海警在台湾岛以东海域巡查](https://www.chinanews.com.cn/gn/2026/11-30/10740077.shtml)
-> <font color="comment">依法开展常态化执法巡查行动 · 中新网</font>
-> [外交部重申台湾是中国的一个省](https://www.chinanews.com.cn/gn/2026/11-30/10740108.shtml)
-> <font color="comment">回应所谓台湾地区选举，强调不存在所谓总统选举 · 中新网</font>
-> [学生人工智能素养纳入教育质量评估](https://www.chinanews.com.cn/gn/2026/11-30/10740096.shtml)
-> <font color="comment">官方将相关素养纳入教育质量评估体系 · 中新网</font>
-> [全国重点河湖生态流量达标率超90%](https://www.chinanews.com.cn/gn/2026/11-30/10739977.shtml)
-> <font color="comment">水利部称基本生态流量达标率稳定在90%以上 · 中新网</font>
+> [习近平同金正恩举行会谈](https://www.chinanews.com.cn/gn/2026/12-01/10740973.shtml)
+> <font color="comment">双方就中朝关系及共同关心的问题交换意见 · 中新网</font>
+> [广电总局部署微短剧专项治理](https://www.chinanews.com.cn/gn/2026/12-02/10741034.shtml)
+> <font color="comment">重点解决低俗化等问题，规范行业发展 · 中新网</font>
+> [2027年全国征兵今起报名](https://www.chinanews.com.cn/gn/2026/12-01/10741022.shtml)
+> <font color="comment">适龄青年可通过官方渠道进行网上报名 · 中新网</font>
+> [中国规范地震预警第三方播发服务](https://www.chinanews.com.cn/gn/2026/12-01/10741002.shtml)
+> <font color="comment">公益播发不得收费，也不得进行广告营销 · 中新网</font>
+> [全国台企联完成换届](https://www.chinanews.com.cn/gn/2026/12-01/10740949.shtml)
+> <font color="comment">宋涛希望新一届理监事会继往开来 · 中新网</font>
+> [首颗雄安造卫星在轨运行超百天](https://www.chinanews.com.cn/gn/2026/12-01/10740969.shtml)
+> <font color="comment">京雄协同推进卫星批量生产 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">11月30日 星期一</font>
+<font color="comment">12月2日 星期三</font>
 
 **河南 · 洛阳**
-> [河南省社会治理条例施行一周年](http://www.ha.news.cn/20261130/68af0572b8b74b448b8407e793a2ff6b/c.html)
-> <font color="comment">治理力量下沉基层，群众满意度提升 · 新华网河南</font>
-> [中原首个量超智融合计算系统上线](https://www.chinanews.com.cn/gn/2026/11-29/10739632.shtml)
-> <font color="comment">融合量子、超算与智能计算的系统投入运行 · 中新网河南</font>
-> [全省首笔跨国公司跨境资金集中运营落地](http://www.ha.news.cn/20261130/4961ae77261b491aad9ff7a698d39e63/c.html)
-> <font color="comment">本外币跨境资金集中运营业务实现首单突破 · 新华网河南</font>
-> [第十届强网论坛在郑州举行](https://www.chinanews.com.cn/gn/2026/11-29/10739651.shtml)
-> <font color="comment">聚焦智能时代的网络安全新格局 · 中新网河南</font>
+> [周祖翼在郑州调研科技创新](http://www.ha.news.cn/20261201/281f3c374ad14c45b09705e6e6ea9e6b/c.html)
+> <font color="comment">强调推动科技创新与产业创新深度融合 · 新华网河南</font>
+> [河南省政府常务会议研究多项工作](http://www.ha.news.cn/20261201/7a76081ff9764213a9d399a5be08501f/c.html)
+> <font color="comment">会议聚焦生态、教育、安全发展等议题 · 新华网河南</font>
+> [黄河双展呈现八十载治黄史](https://www.chinanews.com.cn/cul/2026/12-01/10740732.shtml)
+> <font color="comment">两场展览联袂展示黄河治理历程 · 中新网河南</font>
+> [漯河港扩容提升工程码头主体完工](https://www.ha.chinanews.com.cn/news/dfxw/2026/1201/72087.shtml)
+> <font color="comment">水工码头主体建成，为后续投运奠定基础 · 中新网河南</font>
 
 **AI 科技**
-> [天翼云与无问芯穹合资公司揭牌](https://www.qbitai.com/2026/11/513872.html)
-> <font color="comment">以国产推理引擎夯实国产AI算力底座 · 量子位</font>
-> [物原科技发布物理世界模拟器TensorOrbit](https://www.qbitai.com/2026/11/513865.html)
-> <font color="comment">10秒生成AI自主进化训练场，推动物理智能扩展 · 量子位</font>
-> [AI大模型周榜发布](https://www.ithome.com/1/034/506.htm)
-> <font color="comment">谷歌Gemini 4 Neon xHigh登综合榜第三，字节新模型入生图榜 · IT之家</font>
-> [华为公布音频九大黑科技](https://www.ithome.com/1/034/566.htm)
-> <font color="comment">包括自研第三代音频AI芯片、星闪连接与射频天线技术 · IT之家</font>
+> [百度开源0.5B模型具强视觉能力](https://www.qbitai.com/2026/12/514133.html)
+> <font color="comment">小参数模型实现接近大模型的视觉理解水平 · 量子位</font>
+> [Claude内部模型连发密码学论文](https://www.qbitai.com/2026/12/514115.html)
+> <font color="comment">385个定理全部通过Lean形式化验证 · 量子位</font>
+> [黄仁勋称公司遵守美出口管制](https://www.ithome.com/1/035/371.htm)
+> <font color="comment">承诺Megaspeed未向中国转运芯片 · IT之家</font>
+> [奔驰与Meta合作引入AI眼镜](https://www.ithome.com/1/035/348.htm)
+> <font color="comment">将AI眼镜融入汽车数字化体验 · IT之家</font>
 
 **今日观察**
-<font color="comment">地震与袭击等突发事件牵动国际安全，国内聚焦互联网治理与周边外交，AI算力与模型竞争持续升温。</font>
+<font color="comment">国际冲突与安全议题突出，国内政策治理与AI前沿进展并行。</font>

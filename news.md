@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月3日 星期四</font>
+<font color="comment">12月4日 星期五</font>
 
 **国际**
-> [美国本流感季感染超460万例](https://www.chinanews.com.cn/gj/2026/12-02/10741600.shtml)
-> <font color="comment">已有约3400人死亡，疫情规模引发公共卫生关注。 · 中新网</font>
-> [尼日利亚中部武装袭击致52人死亡](https://www.chinanews.com.cn/gj/2026/12-02/10741448.shtml)
-> <font color="comment">多地接连发生袭击事件，当地安全形势持续紧张。 · 中新网</font>
-> [以色列完成新型反导系统首飞测试](https://www.chinanews.com.cn/gj/2026/12-02/10741668.shtml)
-> <font color="comment">新一代远程反导系统完成首次飞行测试，能力获验证。 · 中新网</font>
-> [阿联酋退出苏丹问题四方机制](https://www.chinanews.com.cn/gj/2026/12-02/10741669.shtml)
-> <font color="comment">阿联酋宣布退出该对话机制，苏丹问题斡旋格局生变。 · 中新网</font>
-> [巴西第三季度经济环比下降0.4%](https://www.chinanews.com.cn/gj/2026/12-02/10741735.shtml)
-> <font color="comment">巴西经济出现季度萎缩，增长动能有所减弱。 · 中新网</font>
-> [美众议院通过法案要求公开爱泼斯坦案文件](https://www.chinanews.com.cn/gj/2026/12-02/10741456.shtml)
-> <font color="comment">法案要求强制公开更多相关文件，后续待参议院审议。 · 中新网</font>
+> [俄外交部：美不释放被扣记者将反制](https://www.chinanews.com.cn/gj/2026/12-04/10742411.shtml)
+> <font color="comment">俄方就记者被扣事件向美方施压，称将采取对等措施 · 中新网</font>
+> [埃塞俄比亚修宪 现任总理将任总统](https://www.chinanews.com.cn/gj/2026/12-04/10742410.shtml)
+> <font color="comment">修宪调整权力架构，现任总理将转任总统职务 · 中新网</font>
+> [日媒：日本即将在北海道部署远程导弹](https://www.chinanews.com.cn/gj/2026/12-03/10742343.shtml)
+> <font color="comment">部署计划引发当地居民对安全风险的担忧 · 中新网</font>
+> [英国将禁止公共部门支付勒索软件赎金](https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml)
+> <font color="comment">新规旨在遏制网络攻击获利链条，强化公共机构防护 · 中新网</font>
+> [法国预测2026年为有记录以来最热一年](https://www.chinanews.com.cn/gj/2026/12-04/10742412.shtml)
+> <font color="comment">官方气候预测显示高温纪录可能再被刷新 · 中新网</font>
+> [黄仁勋出席美参议院听证会否认泄密](https://www.chinanews.com.cn/gj/2026/12-04/10742432.shtml)
+> <font color="comment">英伟达CEO就机密问题作证，特朗普公开表态支持 · 中新网</font>
 
 **国内**
-> [沈晓明被查](https://www.chinanews.com.cn/gn/2026/12-02/10741636.shtml)
-> <font color="comment">十四届全国人大社会建设委员会副主任委员沈晓明接受审查调查。 · 中新网</font>
-> [迪迩六号、迪迩十一号组合体成功发射](https://www.chinanews.com.cn/gn/2026/12-02/10741680.shtml)
-> <font color="comment">两型空间试验器组合体顺利入轨，将开展在轨试验。 · 中新网</font>
-> [我国拟规范人形机器人伦理设计要求](https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml)
-> <font color="comment">拟制定标准，明确机器人身份提示与情感陪伴边界。 · 中新网</font>
-> [中国驻美大使谈中美元首深圳之约](https://www.chinanews.com.cn/gn/2026/12-02/10741702.shtml)
-> <font color="comment">称其为两国关系提供新的战略指引，释放稳定信号。 · 中新网</font>
-> [广西打造平陆运河经济带](https://www.chinanews.com.cn/gn/2026/12-02/10741699.shtml)
-> <font color="comment">推动从临江望海迈向通江达海，重塑区域发展格局。 · 中新网</font>
-> [国际原子能机构肯定中国核技术产业链](https://www.chinanews.com.cn/gn/2026/12-02/10741657.shtml)
-> <font color="comment">副总干事称中国核技术产业链为全球提供协同范本。 · 中新网</font>
+> [外交部：日方应立即停止侵权挑衅](https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml)
+> <font color="comment">中方就相关问题向日方提出严正交涉，要求停止挑衅举动 · 中新网</font>
+> [九部门部署人工智能加城市治理行动](https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml)
+> <font color="comment">多部门联合推进城市治理智能体建设与应用落地 · 中新网</font>
+> [中老铁路5周年：回家路短了](https://www.chinanews.com.cn/gn/2026/12-03/10742354.shtml)
+> <font color="comment">通车五年客货运输持续增长，沿线民众出行更便利 · 中新网</font>
+> [中餐申遗成功 欧洲记者撰文称赞](https://www.chinanews.com.cn/gn/2026/12-03/10742340.shtml)
+> <font color="comment">中餐入选非遗名录，外界关注其文化价值与情感联结 · 中新网</font>
+> [广西公立医院改革全域提质](https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml)
+> <font color="comment">梧州示范项目带动群众就医负担稳步下降 · 中新网</font>
+> [五位农业农村领域代表共话科技兴农](https://www.chinanews.com.cn/gn/2026/12-03/10742377.shtml)
+> <font color="comment">代表围绕科技强农分享实践经验与发展思路 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月3日 星期四</font>
+<font color="comment">12月4日 星期五</font>
 
 **河南 · 洛阳**
-> [2026年河南省宪法宣传周启动](http://www.ha.news.cn/20261202/ca45ac1fd997453595b956fd2a8a3c50/c.html)
-> <font color="comment">全省宪法宣传周活动正式启动，推动宪法精神深入人心。 · 新华网河南</font>
-> [河南省人大1165件代表建议办结](http://www.ha.news.cn/20261202/040c143f8cd84a92955187c62ca15d0f/c.html)
-> <font color="comment">省十四届人大四次会议代表建议已全部办理完毕。 · 新华网河南</font>
-> [豫海通豫企出海能力评估平台上线](https://www.ha.chinanews.com.cn/news/hnxw/2026/1202/72101.shtml)
-> <font color="comment">平台上线，为企业出海提供能力评估与相关服务。 · 中新网河南</font>
-> [焦平高速建设忙](http://henan.people.com.cn/n2/2026/1202/c351638-41766852.html)
-> <font color="comment">焦平高速项目加紧施工，建设进度持续推进。 · 人民网河南</font>
+> [河南洛阳：三轮小车驶向世界](http://henan.people.com.cn/n2/2026/1203/c351638-41768155.html)
+> <font color="comment">洛阳三轮车企业拓展海外市场，产品出口多国 · 人民网河南</font>
+> [全省先进制造业大会召开](http://www.ha.news.cn/20261204/2fb63295246243c980d7508d9adfcd7f/c.html)
+> <font color="comment">会议部署先进制造业发展，周祖翼出席并讲话 · 新华网河南</font>
+> [郑企出海服务港在郑州揭牌](http://www.ha.news.cn/20261204/7e6854a59e7e4213a5f1506fcd2cb24f/c.html)
+> <font color="comment">河南首个政府主导的企业出海综合服务平台启用 · 新华网河南</font>
+> [河南温室气体回收技术引海外关注](https://www.chinanews.com.cn/cj/shipin/cns-d/2026/12-03/news1076692.shtml)
+> <font color="comment">本地技术方案推动温室气体回收再利用获海外客户青睐 · 中新网河南</font>
 
 **AI 科技**
-> [谷歌发布Gemini 4 Live与Translate模型](https://www.ithome.com/1/036/051.htm)
-> <font color="comment">延迟大幅降低，新增2000余种预设语音。 · IT之家</font>
-> [欧盟AI脱衣禁令生效](https://www.ithome.com/1/036/046.htm)
-> <font color="comment">违规最高罚款3500万欧元或年营业额的7%。 · IT之家</font>
-> [阶跃Step 5登场](https://www.ifanr.com/1697546)
-> <font color="comment">新模型实测显示可缓解AI冗长推理问题。 · 爱范儿</font>
-> [OpenAI向更多用户开放Dots智能体](https://www.ithome.com/1/036/035.htm)
-> <font color="comment">ChatGPT移动端将新增该智能体的专属入口。 · IT之家</font>
+> [Claude攻克数十年数学悬案](https://www.qbitai.com/2026/12/514860.html)
+> <font color="comment">希尔伯特空间不变子空间问题被AI模型成功破解 · 量子位</font>
+> [谷歌最强医疗AI模型MedGemma 2登场](https://www.ithome.com/1/036/705.htm)
+> <font color="comment">新模型可查漏补缺，辅助医生提升诊疗准确性 · IT之家</font>
+> [八巨头呼吁升级密码标准防量子破解](https://www.ifanr.com/1698418)
+> <font color="comment">MiniMax M4发布并跑通国产算力训推 · 爱范儿</font>
+> [OpenAI与Anthropic罕见联手呼吁升级密码](https://www.ifanr.com/1698121)
+> <font color="comment">八大巨头紧急倡议应对量子计算破解密码风险 · 爱范儿</font>
 
 **今日观察**
-<font color="comment">国际安全与公共卫生风险交织，国内航天与AI治理同步推进。</font>
+<font color="comment">国际博弈与安全议题升温，国内聚焦AI治理与制造业升级。</font>

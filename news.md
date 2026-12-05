@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月4日 星期五</font>
+<font color="comment">12月5日 星期六</font>
 
 **国际**
-> [俄外交部：美不释放被扣记者将反制](https://www.chinanews.com.cn/gj/2026/12-04/10742411.shtml)
-> <font color="comment">俄方就记者被扣事件向美方施压，称将采取对等措施 · 中新网</font>
-> [埃塞俄比亚修宪 现任总理将任总统](https://www.chinanews.com.cn/gj/2026/12-04/10742410.shtml)
-> <font color="comment">修宪调整权力架构，现任总理将转任总统职务 · 中新网</font>
-> [日媒：日本即将在北海道部署远程导弹](https://www.chinanews.com.cn/gj/2026/12-03/10742343.shtml)
-> <font color="comment">部署计划引发当地居民对安全风险的担忧 · 中新网</font>
-> [英国将禁止公共部门支付勒索软件赎金](https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml)
-> <font color="comment">新规旨在遏制网络攻击获利链条，强化公共机构防护 · 中新网</font>
-> [法国预测2026年为有记录以来最热一年](https://www.chinanews.com.cn/gj/2026/12-04/10742412.shtml)
-> <font color="comment">官方气候预测显示高温纪录可能再被刷新 · 中新网</font>
-> [黄仁勋出席美参议院听证会否认泄密](https://www.chinanews.com.cn/gj/2026/12-04/10742432.shtml)
-> <font color="comment">英伟达CEO就机密问题作证，特朗普公开表态支持 · 中新网</font>
+> [伊朗称击落美军F-16战机](https://www.chinanews.com.cn/gj/2026/12-05/10743282.shtml)
+> <font color="comment">美方另称一架F-16在霍尔木兹海峡附近坠毁，双方说法不一 · 中新网</font>
+> [乌克兰首都遇袭已致2死](https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml)
+> <font color="comment">多方敦促俄罗斯尽快确定和谈日期，局势仍待观察 · 中新网</font>
+> [美常驻联合国代表将任白宫新闻秘书](https://www.chinanews.com.cn/gj/2026/12-05/10743273.shtml)
+> <font color="comment">特朗普宣布这一人事调整，白宫对外发声团队将换人 · 中新网</font>
+> [博尔顿获刑6个月 特朗普回应](https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml)
+> <font color="comment">美国前总统国家安全事务助理被判刑，特朗普就此表态 · 中新网</font>
+> [英国多项社保线上服务逐步恢复](https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml)
+> <font color="comment">此前网络攻击影响服务，相关排查工作仍在进行 · 中新网</font>
+> [美国得州枪击致8人受伤](https://www.chinanews.com.cn/gj/2026/12-05/10743172.shtml)
+> <font color="comment">嫌疑人已死亡，事件原因和伤亡情况仍在调查 · 中新网</font>
 
 **国内**
-> [外交部：日方应立即停止侵权挑衅](https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml)
-> <font color="comment">中方就相关问题向日方提出严正交涉，要求停止挑衅举动 · 中新网</font>
-> [九部门部署人工智能加城市治理行动](https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml)
-> <font color="comment">多部门联合推进城市治理智能体建设与应用落地 · 中新网</font>
-> [中老铁路5周年：回家路短了](https://www.chinanews.com.cn/gn/2026/12-03/10742354.shtml)
-> <font color="comment">通车五年客货运输持续增长，沿线民众出行更便利 · 中新网</font>
-> [中餐申遗成功 欧洲记者撰文称赞](https://www.chinanews.com.cn/gn/2026/12-03/10742340.shtml)
-> <font color="comment">中餐入选非遗名录，外界关注其文化价值与情感联结 · 中新网</font>
-> [广西公立医院改革全域提质](https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml)
-> <font color="comment">梧州示范项目带动群众就医负担稳步下降 · 中新网</font>
-> [五位农业农村领域代表共话科技兴农](https://www.chinanews.com.cn/gn/2026/12-03/10742377.shtml)
-> <font color="comment">代表围绕科技强农分享实践经验与发展思路 · 中新网</font>
+> [中餐等60项非遗列入联合国名录](https://www.chinanews.com.cn/gn/2026/12-05/10743301.shtml)
+> <font color="comment">联合国教科文组织非遗大会闭幕，新增60项人类非遗 · 中新网</font>
+> [新万吨大驱183舰亮相](https://www.chinanews.com.cn/gn/2026/12-05/10743274.shtml)
+> <font color="comment">专家解读其技术特点，认为体现中国综合实力增强 · 中新网</font>
+> [我国首部电网公平开放监管规章发布](https://www.chinanews.com.cn/gn/2026/12-05/10743258.shtml)
+> <font color="comment">填补电网公平开放监管制度空白，规范相关市场秩序 · 中新网</font>
+> [陈志坚获2026腾冲科学大奖](https://www.chinanews.com.cn/gn/2026/12-05/10743291.shtml)
+> <font color="comment">免疫生物学家获奖，腾冲科学家论坛同期开幕 · 中新网</font>
+> [海军三型主战舰将面向公众开放](https://www.chinanews.com.cn/gn/2026/12-05/10743255.shtml)
+> <font color="comment">三型舰艇开放参观，专家解释选择这三型的原因 · 中新网</font>
+> [国际志愿者年中国主场活动在沪举办](https://www.chinanews.com.cn/gn/2026/12-05/10743324.shtml)
+> <font color="comment">联合国2026国际志愿者年中国主场活动落地上海 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月4日 星期五</font>
+<font color="comment">12月5日 星期六</font>
 
 **河南 · 洛阳**
-> [河南洛阳：三轮小车驶向世界](http://henan.people.com.cn/n2/2026/1203/c351638-41768155.html)
-> <font color="comment">洛阳三轮车企业拓展海外市场，产品出口多国 · 人民网河南</font>
-> [全省先进制造业大会召开](http://www.ha.news.cn/20261204/2fb63295246243c980d7508d9adfcd7f/c.html)
-> <font color="comment">会议部署先进制造业发展，周祖翼出席并讲话 · 新华网河南</font>
-> [郑企出海服务港在郑州揭牌](http://www.ha.news.cn/20261204/7e6854a59e7e4213a5f1506fcd2cb24f/c.html)
-> <font color="comment">河南首个政府主导的企业出海综合服务平台启用 · 新华网河南</font>
-> [河南温室气体回收技术引海外关注](https://www.chinanews.com.cn/cj/shipin/cns-d/2026/12-03/news1076692.shtml)
-> <font color="comment">本地技术方案推动温室气体回收再利用获海外客户青睐 · 中新网河南</font>
+> [中国一拖第400万台拖拉机下线](https://www.ha.chinanews.com.cn/news/hnxw/2026/1204/72134.shtml)
+> <font color="comment">东方红拖拉机第400万台完成交付，标志制造能力提升 · 中新网河南</font>
+> [马来西亚榴莲贸易中国中心落户郑州](https://www.chinanews.com.cn/cj/2026/12-04/10742703.shtml)
+> <font color="comment">该中心落地郑州，将推动中马农产品贸易对接 · 中新网河南</font>
+> [河南郸城特色产业串起增收链](http://www.ha.news.cn/20261204/cd22b07098a442d7b0140a58fd35c843/c.html)
+> <font color="comment">当地以花、鸭、伞等产业带动乡村增收 · 新华网河南</font>
+> [河南制造强省建设新坐标](https://www.ha.chinanews.com.cn/news/hnxw/2026/1204/72133.shtml)
+> <font color="comment">河南明确制造业发展方向，推进制造强省建设 · 中新网河南</font>
 
 **AI 科技**
-> [Claude攻克数十年数学悬案](https://www.qbitai.com/2026/12/514860.html)
-> <font color="comment">希尔伯特空间不变子空间问题被AI模型成功破解 · 量子位</font>
-> [谷歌最强医疗AI模型MedGemma 2登场](https://www.ithome.com/1/036/705.htm)
-> <font color="comment">新模型可查漏补缺，辅助医生提升诊疗准确性 · IT之家</font>
-> [八巨头呼吁升级密码标准防量子破解](https://www.ifanr.com/1698418)
-> <font color="comment">MiniMax M4发布并跑通国产算力训推 · 爱范儿</font>
-> [OpenAI与Anthropic罕见联手呼吁升级密码](https://www.ifanr.com/1698121)
-> <font color="comment">八大巨头紧急倡议应对量子计算破解密码风险 · 爱范儿</font>
+> [奥数金牌进入15B模型时代](https://www.qbitai.com/2026/12/515458.html)
+> <font color="comment">国产开源模型可在手机端运行，数学推理能力受关注 · 量子位</font>
+> [MiniMax M4实测硬刚硅谷](https://www.qbitai.com/2026/12/515034.html)
+> <font color="comment">3T参数开源旗舰模型实测表现引发行业讨论 · 量子位</font>
+> [英国国王会见科技企业谈AI监管](https://www.ithome.com/1/037/449.htm)
+> <font color="comment">查尔斯三世会见谷歌、英伟达、OpenAI等，推动监管框架 · IT之家</font>
+> [Anthropic称AI提升更依赖算法](https://www.ithome.com/1/037/448.htm)
+> <font color="comment">多数Claude模型训练算力低于10²⁶ FLOPs，算法改进更关键 · IT之家</font>
 
 **今日观察**
-<font color="comment">国际博弈与安全议题升温，国内聚焦AI治理与制造业升级。</font>
+<font color="comment">国际冲突与安全事件频发，国内非遗与制造亮点突出，AI模型竞争转向算法与开源。</font>

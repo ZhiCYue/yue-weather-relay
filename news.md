@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月6日 星期日</font>
+<font color="comment">12月7日 星期一</font>
 
 **国际**
-> [中方反对美涉华人权错误言论](https://www.chinanews.com.cn/gj/2026/12-06/10743630.shtml)
-> <font color="comment">中方敦促美方及个别国家停止借人权问题干涉中国内政 · 中新网</font>
-> [沙特联军对胡塞武装展开军事行动](https://www.chinanews.com.cn/gj/2026/12-05/10743553.shtml)
-> <font color="comment">沙特主导联军宣布采取坚决军事行动，地区局势或进一步紧张 · 中新网</font>
-> [伊朗称美军误击己方F-16战机](https://www.chinanews.com.cn/gj/2026/12-06/10743556.shtml)
-> <font color="comment">伊方披露美军误击事件，美方尚未证实，双方说法存分歧 · 中新网</font>
-> [日本民众抗议政府部署远程导弹](https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml)
-> <font color="comment">当地民众集会反对导弹部署计划，担忧地区安全形势恶化 · 中新网</font>
-> [巴基斯坦一矿区营地遇袭致伤亡](https://www.chinanews.com.cn/gj/2026/12-05/10743390.shtml)
-> <font color="comment">袭击造成多人伤亡，当地安全形势引发关注 · 中新网</font>
-> [美国费城枪击致10岁儿童身亡](https://www.chinanews.com.cn/gj/2026/12-06/10743607.shtml)
-> <font color="comment">疑似死者15岁哥哥开枪，美国枪支暴力问题再引关注 · 中新网</font>
+> [泽连斯基访英争取支持 俄乌继续互袭](https://www.chinanews.com.cn/gj/2026/12-07/10744126.shtml)
+> <font color="comment">乌方寻求更多军事援助，双方境内目标持续遭打击 · 中新网</font>
+> [沙特利雅得地标建筑遭胡塞无人机袭击](https://www.chinanews.com.cn/gj/2026/12-07/10744177.shtml)
+> <font color="comment">袭击针对首都标志性设施，地区紧张局势再度升温 · 中新网</font>
+> [中领馆促美方公正处理梁杰财遇袭案](https://www.chinanews.com.cn/gj/2026/12-07/10744236.shtml)
+> <font color="comment">中方要求彻查案件并保障中国公民安全权益 · 中新网</font>
+> [以色列正直党宣布成功组建政府](https://www.chinanews.com.cn/gj/2026/12-07/10744017.shtml)
+> <font color="comment">组阁结果将提交议会批准，新政府有望上台 · 中新网</font>
+> [梅德韦杰夫再次当选统俄党主席](https://www.chinanews.com.cn/gj/2026/12-07/10744042.shtml)
+> <font color="comment">俄执政党完成党内换届，领导层保持稳定 · 中新网</font>
+> [厄尔尼诺冲击菲律宾水稻 大米进口创新高](https://www.chinanews.com.cn/gj/2026/12-07/10744141.shtml)
+> <font color="comment">减产推高进口需求，粮食安全压力加大 · 中新网</font>
 
 **国内**
-> [中国海警驱离日非法进入钓鱼岛船只](https://www.chinanews.com.cn/gn/2026/12-06/10743692.shtml)
-> <font color="comment">海警依法对日方非法进入我领海船只采取驱离措施 · 中新网</font>
-> [076型两栖攻击舰四川舰即将入列](https://www.chinanews.com.cn/gn/2026/12-06/10743686.shtml)
-> <font color="comment">新型两栖攻击舰入列在即，海军装备建设持续推进 · 中新网</font>
-> [万吨大驱183舰正式命名珠海舰](https://www.chinanews.com.cn/gn/2026/12-06/10743671.shtml)
-> <font color="comment">海军发言人回应命名考量，珠海舰将亮相相关活动 · 中新网</font>
-> [国务院安委办约谈泉州太原](https://www.chinanews.com.cn/gn/2026/12-06/10743654.shtml)
-> <font color="comment">针对安全生产问题对两地开展约谈，督促落实整改责任 · 中新网</font>
-> [开局之年看规划落实进度条](https://www.chinanews.com.cn/gn/2026/12-06/10743620.shtml)
-> <font color="comment">新质生产力加速发展，多项规划任务稳步推进 · 中新网</font>
-> [学习手记维护宪法权威弘扬宪法精神](https://www.chinanews.com.cn/gn/2026/12-06/10743621.shtml)
-> <font color="comment">强调维护宪法权威、弘扬宪法精神的重要意义 · 中新网</font>
+> [中共中央召开党外人士座谈会](https://www.chinanews.com.cn/gn/2026/12-07/10744223.shtml)
+> <font color="comment">习近平主持并讲话，就经济工作征求意见建议 · 中新网</font>
+> [歼-35A真身亮相中国航展](https://www.chinanews.com.cn/gn/2026/12-07/10744297.shtml)
+> <font color="comment">新一代隐身战机公开细节，展示航空工业进展 · 中新网</font>
+> [新型小型化SAR卫星亮相中国航展](https://www.chinanews.com.cn/gn/2026/12-07/10744308.shtml)
+> <font color="comment">卫星具备小型化特点，提升遥感观测能力 · 中新网</font>
+> [巴基斯坦矿产项目遭恐袭 中方哀悼](https://www.chinanews.com.cn/gn/2026/12-07/10744277.shtml)
+> <font color="comment">中方对遇难者表示深切哀悼，关注项目安全 · 中新网</font>
+> [中方回应梁杰财在纽约遇袭身亡](https://www.chinanews.com.cn/gn/2026/12-07/10744255.shtml)
+> <font color="comment">外交部表达沉痛哀悼，要求美方妥善处理 · 中新网</font>
+> [外交部：中国没有所谓仇日教育](https://www.chinanews.com.cn/gn/2026/12-07/10744272.shtml)
+> <font color="comment">中方驳斥相关说法，反对挑动对立情绪 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月6日 星期日</font>
+<font color="comment">12月7日 星期一</font>
 
 **河南 · 洛阳**
-> [丁薛祥出席郑卢空中丝路论坛](http://henan.people.com.cn/n2/2026/1206/c351638-41771185.html)
-> <font color="comment">论坛在郑州举办，聚焦空中丝绸之路国际合作新未来 · 人民网河南</font>
-> [空中丝路合作伙伴货运联盟成立](https://www.news.cn/fortune/20261205/db9bc1ba431a4d1ab0ca36950da15dc6/c.html)
-> <font color="comment">联盟在郑州成立，推动沿线航空货运协同发展 · 新华网河南</font>
-> [郑卢空中丝路论坛发布14项成果](https://www.chinanews.com.cn/cj/2026/12-05/10743297.shtml)
-> <font color="comment">论坛集中发布多项重大成果，深化中卢经贸合作 · 中新网河南</font>
-> [美国青少年在河南鹤壁体验中国文化](http://www.ha.news.cn/20261205/78afe9d6bdd0470a8b5dc64c6bf2ef41/c.html)
-> <font color="comment">美国青少年赴豫参加文化交流，增进相互了解 · 新华网河南</font>
+> [河南发布道路结冰黄色预警](https://www.news.cn/20261206/8d2389dc21644e0c8eac05be323d9322/c.html)
+> <font color="comment">气象部门提示路面结冰，出行需注意安全 · 新华网河南</font>
+> [郑州—卢森堡空中丝绸之路论坛开幕](http://www.ha.news.cn/20261207/f9c64c36835a4267aa0b407e1c61410e/c.html)
+> <font color="comment">国际合作论坛举行，聚焦航空货运与经贸往来 · 新华网河南</font>
+> [行进中国丨三彩出新意 釉色绘新篇](http://henan.people.com.cn/n2/2026/1206/c351638-41771077.html)
+> <font color="comment">洛阳三彩技艺推陈出新，传统工艺焕发活力 · 人民网河南</font>
+> [郑州传感器企业加速布局人工智能](https://www.chinanews.com.cn/cj/shipin/cns-d/2026/12-07/news1077018.shtml)
+> <font color="comment">本地企业拓展AI赛道，推动产业升级 · 中新网河南</font>
 
 **AI 科技**
-> [奥数金牌进入15B模型时代](https://www.qbitai.com/2026/12/515458.html)
-> <font color="comment">国产开源模型实现突破，手机端即可运行 · 量子位</font>
-> [OpenAI宣称证伪四维光滑庞加莱猜想](https://www.qbitai.com/2026/12/515507.html)
-> <font color="comment">AI参与数学前沿问题研究，引发学界关注与讨论 · 量子位</font>
-> [OpenAI与Anthropic联手发声明](https://www.ifanr.com/1698991)
-> <font color="comment">两家称AI发现互联网密码学底层弱点，暂不构成威胁 · 爱范儿</font>
-> [SK海力士与台积电谋求降低对英伟达依赖](https://www.ithome.com/1/037/691.htm)
-> <font color="comment">英伟达风波敲响警钟，芯片企业调整供应链策略 · IT之家</font>
+> [中国电信285B大模型正式发布](https://www.qbitai.com/2026/12/515753.html)
+> <font color="comment">大模型覆盖多个场景，实测展示应用能力 · 量子位</font>
+> [OpenAI与Anthropic联手声明AI安全发现](https://www.ifanr.com/1698991)
+> <font color="comment">两家称AI发现互联网密码学底层弱点但暂不构成威胁 · 爱范儿</font>
+> [AI大模型周榜：Gemini 4居首](https://www.ithome.com/1/038/082.htm)
+> <font color="comment">GLM 5.4首次登场，榜单反映模型竞争格局 · IT之家</font>
+> [李开复：中国AI将以压倒性低价普及](https://www.ithome.com/1/038/014.htm)
+> <font color="comment">他认为低成本将推动AI大规模落地应用 · IT之家</font>
 
 **今日观察**
-<font color="comment">国际安全与地区冲突升温，国内装备建设与安全生产并进，河南空中丝路合作深化，AI前沿突破频现。</font>
+<font color="comment">国际冲突与外交交涉交织，国内聚焦经济部署与航展新装备，AI大模型竞争持续升温。</font>

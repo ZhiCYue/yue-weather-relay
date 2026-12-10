@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月9日 星期三</font>
+<font color="comment">12月10日 星期四</font>
 
 **国际**
-> [阿富汗称对巴基斯坦发动报复性空袭](https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml)
-> <font color="comment">阿方称空袭已致24人伤亡，两国紧张局势进一步升级。 · 中新网</font>
-> [沙特利雅得一大楼遭袭致13人受伤](https://www.chinanews.com.cn/gj/2026/12-09/10745395.shtml)
-> <font color="comment">袭击发生在沙特首都，具体袭击来源与动机尚未明确。 · 中新网</font>
-> [古巴就飞机侵犯领空向美加交涉](https://www.chinanews.com.cn/gj/2026/12-09/10745330.shtml)
-> <font color="comment">古巴表示绝不容忍此类行为逍遥法外，要求美加作出解释。 · 中新网</font>
-> [外媒关注波兰总理访华](https://www.chinanews.com.cn/gj/2026/12-09/10745588.shtml)
-> <font color="comment">双边经贸合作成为此访焦点，欧洲对华接触动向受关注。 · 中新网</font>
-> [美国战争部更名条款被删除](https://www.chinanews.com.cn/gj/2026/12-09/10745429.shtml)
-> <font color="comment">相关更名条款最终未获保留，反映美国内部分歧。 · 中新网</font>
-> [国际SOS发布全球风险展望报告](https://www.chinanews.com.cn/gj/2026/12-09/10745599.shtml)
-> <font color="comment">报告对2027年度全球安全与健康风险作出预判。 · 中新网</font>
+> [内塔尼亚胡被要求腾出议会办公室](https://www.chinanews.com.cn/gj/2026/12-10/10746445.shtml)
+> <font color="comment">艾森科特新政府即将接受信任投票，以色列政坛或迎变局 · 中新网</font>
+> [普京称泽连斯基可赴莫斯科会晤](https://www.chinanews.com.cn/gj/2026/12-10/10746441.shtml)
+> <font color="comment">俄方就领导人会晤地点作出表态，乌方尚未回应 · 中新网</font>
+> [普京称发展对华关系是外交优先方向](https://www.chinanews.com.cn/gj/2026/12-10/10746402.shtml)
+> <font color="comment">俄方重申对华关系在其外交布局中的优先地位 · 中新网</font>
+> [韩国国会通过最高法院院长弹劾案](https://www.chinanews.com.cn/gj/2026/12-10/10746191.shtml)
+> <font color="comment">韩国国会表决通过弹劾最高法院院长动议案 · 中新网</font>
+> [印度尼帕病毒感染已致5人死亡](https://www.chinanews.com.cn/gj/2026/12-10/10746244.shtml)
+> <font color="comment">特伦甘纳邦出现尼帕病毒感染死亡病例，引发防控关注 · 中新网</font>
+> [美国会公布2027财年国防授权法案妥协版](https://www.chinanews.com.cn/gj/2026/12-10/10746181.shtml)
+> <font color="comment">两院就新财年国防授权法案达成妥协版本并对外公布 · 中新网</font>
 
 **国内**
-> [全国生育保险参保达2.6亿人](https://www.chinanews.com.cn/gn/2026/12-09/10745674.shtml)
-> <font color="comment">216个统筹区已将灵活就业人员纳入生育保险覆盖范围。 · 中新网</font>
-> [南京经开区原副主任杨有林被执行死刑](https://www.chinanews.com.cn/gn/2026/12-09/10745708.shtml)
-> <font color="comment">该案为落马官员严重违纪违法案件，已依法执行。 · 中新网</font>
-> [宜涪高铁大山隧道贯通](https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml)
-> <font color="comment">沿江高铁最难段加速攻坚，为全线建设推进创造条件。 · 中新网</font>
-> [中柬金龙2026联合演习落幕](https://www.chinanews.com.cn/gn/2026/12-09/10745707.shtml)
-> <font color="comment">演习完成既定课目，体现两军务实合作持续深化。 · 中新网</font>
-> [台经济界称两岸脱钩不可行](https://www.chinanews.com.cn/gn/2026/12-09/10745701.shtml)
-> <font color="comment">台湾经济界人士认为合作仍是两岸经贸的方向。 · 中新网</font>
-> [钱学森图书馆纪念钱学森诞辰115周年](https://www.chinanews.com.cn/gn/2026/12-09/10745720.shtml)
-> <font color="comment">上海交大推出系列活动，弘扬科学家精神。 · 中新网</font>
+> [我国经济稳健前行动能向新结构向优](https://www.chinanews.com.cn/gn/2026/12-10/10746454.shtml)
+> <font color="comment">官方表述称经济运行态势更趋明显，结构持续优化 · 中新网</font>
+> [小洋山北作业区又一码头投产运营](https://www.chinanews.com.cn/gn/2026/12-10/10746471.shtml)
+> <font color="comment">每年新增通过能力150万标箱，提升上海港吞吐能力 · 中新网</font>
+> [四川西宁高速幸福隧道双幅贯通](https://www.chinanews.com.cn/gn/2026/12-10/10746500.shtml)
+> <font color="comment">项目预计2027年建成通车，推进区域交通建设 · 中新网</font>
+> [西宁至成都铁路四川段一隧道贯通](https://www.chinanews.com.cn/gn/2026/12-10/10746468.shtml)
+> <font color="comment">玛莫柯2号隧道贯通，为全线建设推进创造条件 · 中新网</font>
+> [衢丽铁路万吨梁体完成精准转身](https://www.chinanews.com.cn/gn/2026/12-10/10746505.shtml)
+> <font color="comment">智能技术助力关键节点突破，铁路建设取得进展 · 中新网</font>
+> [廖涛谈迈向专利强国路径](https://www.chinanews.com.cn/gn/2026/12-10/10746493.shtml)
+> <font color="comment">提出让纸面权利转化为市场价值，推动专利运用 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月9日 星期三</font>
+<font color="comment">12月10日 星期四</font>
 
 **河南 · 洛阳**
-> [对话陶器碎片 完成古都拼图](http://henan.people.com.cn/n2/2026/1209/c351638-41773674.html)
-> <font color="comment">洛阳考古工作者通过陶器碎片复原古都历史面貌。 · 人民网河南</font>
-> [河南洛阳古村老宅里的新光景](http://henan.people.com.cn/n2/2026/1208/c351638-41772787.html)
-> <font color="comment">洛阳古村落通过活化利用老宅焕发乡村新活力。 · 人民网河南</font>
-> [河南多部门联动应对降温天气](http://www.ha.news.cn/20261208/4a4625294cf2430ab9947ec00d769727/c.html)
-> <font color="comment">河南多地降温，相关部门联动保障生产生活秩序。 · 新华网河南</font>
-> [解读河南民营经济新规](https://www.ha.chinanews.com.cn/news/hncj/2026/1208/72184.shtml)
-> <font color="comment">新规聚焦民营经济发展，释放支持经营主体信号。 · 中新网河南</font>
+> [王陆进主持省政府常务会议](http://www.ha.news.cn/20261210/d0c1c56057a64956896929ad2c82a935/c.html)
+> <font color="comment">会议研究安全生产、产业发展等工作部署 · 新华网河南</font>
+> [登封谋划打造世界级文旅目的地](https://www.chinanews.com.cn/gn/2026/12-10/10746537.shtml)
+> <font color="comment">少林功夫发源地推进文旅产业升级与目的地建设 · 中新网河南</font>
+> [荥阳十五五推动泵阀产业高端化](https://www.chinanews.com.cn/gn/2026/12-09/10745556.shtml)
+> <font color="comment">当地规划推动泵阀产业向高端化方向迈进 · 中新网河南</font>
+> [仲景工坊出海传授中医手上功夫](https://www.chinanews.com.cn/sh/2026/12-09/10745679.shtml)
+> <font color="comment">河南中医技艺通过工坊形式向海外传播推广 · 中新网河南</font>
 
 **AI 科技**
-> [信通院方升大模型评测结果揭晓](https://www.ithome.com/1/039/458.htm)
-> <font color="comment">Claude Fable 5.2居首，MiniMax M4为前十唯一国产模型。 · IT之家</font>
-> [浙大校友三年两夺NeurIPS最佳论文](https://www.qbitai.com/2026/12/516163.html)
-> <font color="comment">英伟达开源模型获最佳论文，前沿研究竞争加剧。 · 量子位</font>
+> [信通院全球大模型评测结果公布](https://www.qbitai.com/2026/12/516148.html)
+> <font color="comment">前十席位中仅MiniMax M4来自国内，引发行业关注 · 量子位</font>
+> [月之暗面Kimi将发布首款Flash模型](https://www.ithome.com/1/040/134.htm)
+> <font color="comment">消息称该模型可使用国产芯片进行推理 · IT之家</font>
+> [江波龙实现30B-MoE模型手机部署](https://www.ithome.com/1/040/145.htm)
+> <font color="comment">端侧AI模型规模提升，PC端模型规模提高3.2倍 · IT之家</font>
 > [昆仑万维推出全音频一体化模型](https://www.qbitai.com/2026/12/516116.html)
-> <font color="comment">SkyAudio为全球首个全音频一体化模型，拓展音频AI应用。 · 量子位</font>
-> [欧盟拟立法限制AI读取员工脑数据](https://www.ithome.com/1/039/486.htm)
-> <font color="comment">立法旨在防范职场脑力监控，划定AI应用边界。 · IT之家</font>
+> <font color="comment">Skywork AI发布SkyAudio，称系全球首个全音频一体化模型 · 量子位</font>
 
 **今日观察**
-<font color="comment">国际安全事件频发，国内民生与基建稳步推进，AI评测与治理成焦点。</font>
+<font color="comment">国际政坛变动与地区疫情受关注，国内基建与经济稳进并重，AI大模型竞争向端侧与国产算力延伸。</font>

@@ -1,14 +1,14 @@
 # 天气早报
-<font color="comment">12月10日 星期四　北京 · 合肥 · 洛阳</font>
+<font color="comment">12月11日 星期五　北京 · 合肥 · 洛阳</font>
 
-> **北京**　中雪　<font color="info">-7° ~ -2°</font>
-> 北风 2级　空气 <font color="warning">重度污染 221</font>
+> **北京**　阴　<font color="info">-11° ~ -4°</font>
+> 北风 2级　空气 <font color="warning">重度污染 245</font>
 
-> **合肥**　小雨　<font color="info">2° ~ 9°</font>
-> 西北风 2级　空气 良 92
+> **合肥**　阴　<font color="info">3° ~ 9°</font>
+> 东北风 3级　空气 轻度污染 105
 
-> **洛阳**　阴　<font color="info">-2° ~ 10°</font>
-> 西风 3级　空气 良 84
+> **洛阳**　阴　<font color="info">0° ~ 6°</font>
+> 东北风 3级　空气 轻度污染 114
 
-**今日提示**　北京中雪伴重度污染，出行注意防护保暖；合肥小雨带伞；洛阳阴天较冷，三城均需添衣防寒。
+**今日提示**　北京今天重度污染且严寒，出行务必戴口罩并穿厚羽绒服；合肥、洛阳轻度污染，适当防护，穿保暖外套。
 <font color="comment">数据来源 Open-Meteo · 空气质量按国标 HJ 633 估算</font>

@@ -2,32 +2,32 @@
 <font color="comment">12月16日 星期三</font>
 
 **国际**
-> [外媒关注习近平G20峰会重要讲话](https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml)
-> <font color="comment">外媒认为中国主张助力全球经济发展，为世界注入稳定性。 · 中新网</font>
-> [普京重温中俄美元首会晤](https://www.chinanews.com.cn/gj/2026/12-15/10749300.shtml)
-> <font color="comment">普京呼吁G20效仿深圳发声，强调多边合作与全球治理。 · 中新网</font>
-> [日本民众集会反对扩军备武](https://www.chinanews.com.cn/gj/2026/12-15/10749043.shtml)
-> <font color="comment">数千民众抗议高市政府扩军备武的危险动向。 · 中新网</font>
-> [旅韩双胞胎大熊猫启程回国](https://www.chinanews.com.cn/gj/2026/12-15/10749210.shtml)
-> <font color="comment">韩国民众依依惜别，为两只大熊猫送上祝福。 · 中新网</font>
-> [沙特推进美制F-35战机采购](https://www.chinanews.com.cn/gj/2026/12-15/10749120.shtml)
-> <font color="comment">若交易达成，沙特或成中东第二个引进该战机的国家。 · 中新网</font>
-> [泰国批准向外国游客收入境费](https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml)
-> <font color="comment">泰国将统一向外国游客收取450泰铢入境费。 · 中新网</font>
+> [毛宁发布中美元首合照](https://www.chinanews.com.cn/gj/2026/12-16/10749761.shtml)
+> <font color="comment">今年内中美元首第四次会晤，毛宁称创造了历史。 · 中新网</font>
+> [外媒关注G20峰会中国主张](https://www.chinanews.com.cn/gj/2026/12-16/10749795.shtml)
+> <font color="comment">中国主张完善全球治理，多边合作承载各方期待。 · 中新网</font>
+> [印度矿难已致18人遇难](https://www.chinanews.com.cn/gj/2026/12-16/10749775.shtml)
+> <font color="comment">约40人仍被困井下，救援工作仍在进行。 · 中新网</font>
+> [日本安保政策转向释放危险信号](https://www.chinanews.com.cn/gj/2026/12-16/10749557.shtml)
+> <font color="comment">拼凑作战体系、发展先进武器，引发外界警惕。 · 中新网</font>
+> [日本民间组织反对无核三原则例外](https://www.chinanews.com.cn/gj/2026/12-16/10749552.shtml)
+> <font color="comment">多个民间组织发表联合声明，反对设置例外规定。 · 中新网</font>
+> [全面零关税带来新机遇](https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml)
+> <font color="comment">中国经验助力非洲现代化，合作空间持续拓展。 · 中新网</font>
 
 **国内**
-> [中央经济工作会议释放民营经济信号](https://www.chinanews.com.cn/gn/2026/12-15/10749272.shtml)
-> <font color="comment">会议提出促进民营经济发展的有力举措，提振市场信心。 · 中新网</font>
-> [对49国单方面免签延长至2028年底](https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml)
-> <font color="comment">中国延长免签政策，世界纷纷点赞这份开放“邀请函”。 · 中新网</font>
-> [我国深入实施三北工程集中攻坚](https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml)
-> <font color="comment">三北工程集中攻坚行动将深入推进，持续改善生态。 · 中新网</font>
-> [我国加速推进AI赋能科学研究](https://www.chinanews.com.cn/gn/2026/12-15/10749311.shtml)
-> <font color="comment">人工智能与科研深度融合，加速科研范式变革。 · 中新网</font>
-> [上海代表团抵台北参加城市论坛](https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml)
-> <font color="comment">2026上海台北城市论坛举行，两市交流持续推进。 · 中新网</font>
-> [甘肃会宁震区仍可能发生余震](https://www.chinanews.com.cn/gn/2026/12-15/10749274.shtml)
-> <font color="comment">震区发布冬季地震避险应对指南，提醒群众注意安全。 · 中新网</font>
+> [习近平对高校思想政治工作作出重要指示](https://www.chinanews.com.cn/gn/2026/12-16/10749876.shtml)
+> <font color="comment">强调高校思想政治工作的重要性，明确相关要求。 · 中新网</font>
+> [习近平就塞尔维亚军工厂爆炸致慰问电](https://www.chinanews.com.cn/gn/2026/12-16/10749875.shtml)
+> <font color="comment">向塞尔维亚代总统丘皮奇致慰问电，表达关切。 · 中新网</font>
+> [多部门向甘肃调拨1000套救灾板房](https://www.chinanews.com.cn/gn/2026/12-16/10749914.shtml)
+> <font color="comment">多部门联合行动，向甘肃调拨救灾板房保障安置。 · 中新网</font>
+> [国台办发布会聚焦双城论坛等热点](https://www.chinanews.com.cn/gn/2026/12-16/10749917.shtml)
+> <font color="comment">回应台艺文人士大陆参会受威胁等热点问题。 · 中新网</font>
+> [15款APP被约谈26款被通报](https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml)
+> <font color="comment">这些APP涉诈情况突出，相关部门加强整治。 · 中新网</font>
+> [2026年中美元首四次会晤精彩瞬间](https://www.chinanews.com.cn/gn/2026/12-16/10749910.shtml)
+> <font color="comment">时政微纪录回顾今年中美元首四次会晤。 · 中新网</font>
 
 <!-- message-break -->
 
@@ -35,24 +35,24 @@
 <font color="comment">12月16日 星期三</font>
 
 **河南 · 洛阳**
-> [2026年河南粮食总产量1359.95亿斤](https://www.ha.chinanews.com.cn/news/hnxw/2026/1215/72274.shtml)
-> <font color="comment">河南粮食产量连续10年站稳1300亿斤台阶，实现十连丰。 · 中新网河南</font>
-> [周祖翼到商丘市调研](http://henan.people.com.cn/n2/2026/1215/c351638-41779007.html)
-> <font color="comment">周祖翼赴商丘调研，了解当地经济社会发展情况。 · 人民网河南</font>
-> [王陆进主持召开省政府常务会议](http://henan.people.com.cn/n2/2026/1215/c351638-41779010.html)
-> <font color="comment">会议研究部署省政府近期重点工作。 · 人民网河南</font>
+> [李强在安徽河南调研三农工作](https://www.chinanews.com.cn/gn/2026/12-16/10749835.shtml)
+> <font color="comment">强调把三农工作放在中国式现代化全局中推进。 · 中新网河南</font>
+> [2026年河南粮食总产量1359.95亿斤](http://henan.people.com.cn/n2/2026/1215/c351638-41779013.html)
+> <font color="comment">河南粮食产量连续10年超1300亿斤，稳产有保障。 · 人民网河南</font>
 > [海内外逾两千武者将论剑少林](https://www.chinanews.com.cn/sh/2026/12-15/10749133.shtml)
-> <font color="comment">少林功夫发源地将迎来海内外两千余名武者切磋交流。 · 中新网河南</font>
+> <font color="comment">少林功夫发源地迎来海内外武者，赛事规模可观。 · 中新网河南</font>
+> [全国首个空港口岸跨境物流指标发布](https://www.chinanews.com.cn/cj/2026/12-15/10749254.shtml)
+> <font color="comment">全国首个空港口岸跨境物流综合指标正式发布。 · 中新网河南</font>
 
 **AI 科技**
-> [谷歌免费开放Gemini Live高级功能](https://www.ithome.com/1/042/492.htm)
-> <font color="comment">全球免费用户可用，支持多任务并行与后台工作。 · IT之家</font>
 > [阿里发布世界模型HappyOyster 1.5](https://www.qbitai.com/2026/12/517377.html)
-> <font color="comment">新增实时文本指令控制，画面响应时间缩短至1秒。 · 量子位</font>
-> [OpenAI称2027年成智能体企业元年](https://www.ithome.com/1/042/501.htm)
-> <font color="comment">OpenAI预测智能体将在企业场景大规模落地。 · IT之家</font>
-> [实测国行苹果AI正式版](https://www.ifanr.com/1701630)
-> <font color="comment">iPhone、Mac均可使用，体验一半欢喜一半忧。 · 爱范儿</font>
+> <font color="comment">新增实时文本指令控制，画面1秒响应。 · 量子位</font>
+> [Seedance2.6正式发布](https://www.ifanr.com/1701883)
+> <font color="comment">视频模型竞争激烈，3.0版本已在路上。 · 爱范儿</font>
+> [云深处发布大型轮足机器人山猫P50](https://www.ithome.com/1/043/078.htm)
+> <font color="comment">全地形负载达70kg，可翻越1m高台。 · IT之家</font>
+> [寒武纪回应大客户取消订单传闻](https://www.ithome.com/1/043/068.htm)
+> <font color="comment">称公司经营、研发工作有序推进。 · IT之家</font>
 
 **今日观察**
-<font color="comment">中国扩大开放与民营经济政策发力，AI产品密集迭代，全球治理与地区安全议题交织。</font>
+<font color="comment">中美元首年内四次会晤成焦点，国内聚焦高校思政与粮食稳产，AI视频模型竞争升温。</font>

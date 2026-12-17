@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月16日 星期三</font>
+<font color="comment">12月17日 星期四</font>
 
 **国际**
-> [毛宁发布中美元首合照](https://www.chinanews.com.cn/gj/2026/12-16/10749761.shtml)
-> <font color="comment">今年内中美元首第四次会晤，毛宁称创造了历史。 · 中新网</font>
-> [外媒关注G20峰会中国主张](https://www.chinanews.com.cn/gj/2026/12-16/10749795.shtml)
-> <font color="comment">中国主张完善全球治理，多边合作承载各方期待。 · 中新网</font>
-> [印度矿难已致18人遇难](https://www.chinanews.com.cn/gj/2026/12-16/10749775.shtml)
-> <font color="comment">约40人仍被困井下，救援工作仍在进行。 · 中新网</font>
-> [日本安保政策转向释放危险信号](https://www.chinanews.com.cn/gj/2026/12-16/10749557.shtml)
-> <font color="comment">拼凑作战体系、发展先进武器，引发外界警惕。 · 中新网</font>
-> [日本民间组织反对无核三原则例外](https://www.chinanews.com.cn/gj/2026/12-16/10749552.shtml)
-> <font color="comment">多个民间组织发表联合声明，反对设置例外规定。 · 中新网</font>
-> [全面零关税带来新机遇](https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml)
-> <font color="comment">中国经验助力非洲现代化，合作空间持续拓展。 · 中新网</font>
+> [伊朗称4艘油轮在霍尔木兹海峡爆炸](https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml)
+> <font color="comment">伊朗宣布海峡通行管控进入新阶段，地区紧张局势升级。 · 中新网</font>
+> [俄乌大换俘3404人创纪录](https://www.chinanews.com.cn/gj/2026/12-17/10750120.shtml)
+> <font color="comment">双方完成大规模人员交换，特朗普女婿参与相关斡旋。 · 中新网</font>
+> [以军炮击联合国驻地致4死](https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml)
+> <font color="comment">叙利亚谴责袭击事件，地区局势进一步升级。 · 中新网</font>
+> [菲律宾部署逾1.2万警力应对弹劾裁决](https://www.chinanews.com.cn/gj/2026/12-17/10750194.shtml)
+> <font color="comment">首都地区加强安保，防范副总统莎拉弹劾案裁决引发动荡。 · 中新网</font>
+> [日本民众广岛集会抗议修订无核三原则](https://www.chinanews.com.cn/gj/2026/12-17/10750248.shtml)
+> <font color="comment">民众要求政府坚持无核三原则，反对相关修订企图。 · 中新网</font>
+> [尼泊尔泥石流灾害遇难人数超4000](https://www.chinanews.com.cn/gj/2026/12-17/10750078.shtml)
+> <font color="comment">8月灾害伤亡持续攀升，救援与善后工作面临严峻挑战。 · 中新网</font>
 
 **国内**
-> [习近平对高校思想政治工作作出重要指示](https://www.chinanews.com.cn/gn/2026/12-16/10749876.shtml)
-> <font color="comment">强调高校思想政治工作的重要性，明确相关要求。 · 中新网</font>
-> [习近平就塞尔维亚军工厂爆炸致慰问电](https://www.chinanews.com.cn/gn/2026/12-16/10749875.shtml)
-> <font color="comment">向塞尔维亚代总统丘皮奇致慰问电，表达关切。 · 中新网</font>
-> [多部门向甘肃调拨1000套救灾板房](https://www.chinanews.com.cn/gn/2026/12-16/10749914.shtml)
-> <font color="comment">多部门联合行动，向甘肃调拨救灾板房保障安置。 · 中新网</font>
-> [国台办发布会聚焦双城论坛等热点](https://www.chinanews.com.cn/gn/2026/12-16/10749917.shtml)
-> <font color="comment">回应台艺文人士大陆参会受威胁等热点问题。 · 中新网</font>
-> [15款APP被约谈26款被通报](https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml)
-> <font color="comment">这些APP涉诈情况突出，相关部门加强整治。 · 中新网</font>
-> [2026年中美元首四次会晤精彩瞬间](https://www.chinanews.com.cn/gn/2026/12-16/10749910.shtml)
-> <font color="comment">时政微纪录回顾今年中美元首四次会晤。 · 中新网</font>
+> [习近平强调支持创新避免马太效应](https://www.chinanews.com.cn/gn/2026/12-17/10750228.shtml)
+> <font color="comment">在支持创新过程中注重公平，防止资源过度集中。 · 中新网</font>
+> [G20峰会闭幕 中美元首年内第四次会晤](https://www.chinanews.com.cn/gn/2026/12-17/10750198.shtml)
+> <font color="comment">峰会期间中美元首再次会晤，中美关系走向受关注。 · 中新网</font>
+> [国家太空领域两个中心挂牌运行](https://www.chinanews.com.cn/gn/2026/12-17/10750213.shtml)
+> <font color="comment">两个中心正式运行，推动太空领域能力建设。 · 中新网</font>
+> [我国核技术应用产业发展目标公布](https://www.chinanews.com.cn/gn/2026/12-17/10750279.shtml)
+> <font color="comment">明确核技术应用产业发展方向与阶段性目标。 · 中新网</font>
+> [全国耕地灌溉面积已超11亿亩](https://www.chinanews.com.cn/gn/2026/12-17/10750224.shtml)
+> <font color="comment">灌溉面积持续扩大，为粮食安全提供基础保障。 · 中新网</font>
+> [最高检发布未成年人保护公益诉讼案例](https://www.chinanews.com.cn/gn/2026/12-17/10750218.shtml)
+> <font color="comment">案例涉及督促整治违规医美等问题，强化未成年人保护。 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月16日 星期三</font>
+<font color="comment">12月17日 星期四</font>
 
 **河南 · 洛阳**
-> [李强在安徽河南调研三农工作](https://www.chinanews.com.cn/gn/2026/12-16/10749835.shtml)
-> <font color="comment">强调把三农工作放在中国式现代化全局中推进。 · 中新网河南</font>
-> [2026年河南粮食总产量1359.95亿斤](http://henan.people.com.cn/n2/2026/1215/c351638-41779013.html)
-> <font color="comment">河南粮食产量连续10年超1300亿斤，稳产有保障。 · 人民网河南</font>
-> [海内外逾两千武者将论剑少林](https://www.chinanews.com.cn/sh/2026/12-15/10749133.shtml)
-> <font color="comment">少林功夫发源地迎来海内外武者，赛事规模可观。 · 中新网河南</font>
-> [全国首个空港口岸跨境物流指标发布](https://www.chinanews.com.cn/cj/2026/12-15/10749254.shtml)
-> <font color="comment">全国首个空港口岸跨境物流综合指标正式发布。 · 中新网河南</font>
+> [李强在安徽、河南调研](http://henan.people.com.cn/n2/2026/1217/c351638-41781326.html)
+> <font color="comment">国务院总理赴两省调研，了解经济社会发展情况。 · 人民网河南</font>
+> [近期河南部分地区仍有雨雪天气](https://www.news.cn/local/20261216/857939e3345f4ffab41dbc1a7315a8c6/c.html)
+> <font color="comment">气象部门提示关注雨雪天气带来的不利影响。 · 新华网河南</font>
+> [对外开放新格局 豫企出海迎哪些新变化](https://www.ha.chinanews.com.cn/news/hncj/2026/1217/72302.shtml)
+> <font color="comment">分析河南企业出海面临的新机遇与新变化。 · 中新网河南</font>
+> [行进中国丨烟火古城演绎文旅新图景](http://henan.people.com.cn/n2/2026/1216/c351638-41780271.html)
+> <font color="comment">古城文旅融合发展，展现烟火气与新图景。 · 人民网河南</font>
 
 **AI 科技**
-> [阿里发布世界模型HappyOyster 1.5](https://www.qbitai.com/2026/12/517377.html)
-> <font color="comment">新增实时文本指令控制，画面1秒响应。 · 量子位</font>
-> [Seedance2.6正式发布](https://www.ifanr.com/1701883)
-> <font color="comment">视频模型竞争激烈，3.0版本已在路上。 · 爱范儿</font>
-> [云深处发布大型轮足机器人山猫P50](https://www.ithome.com/1/043/078.htm)
-> <font color="comment">全地形负载达70kg，可翻越1m高台。 · IT之家</font>
-> [寒武纪回应大客户取消订单传闻](https://www.ithome.com/1/043/068.htm)
-> <font color="comment">称公司经营、研发工作有序推进。 · IT之家</font>
+> [OpenAI自研芯片推理性能超过英伟达](https://www.qbitai.com/2026/12/517511.html)
+> <font color="comment">GPT参与芯片研发，自研芯片推理性能实现突破。 · 量子位</font>
+> [三星公布AI与通用内存路线图](https://www.ithome.com/1/043/332.htm)
+> <font color="comment">计划2030年前过渡到DDR6/LPDDR7，警告存储供应压力。 · IT之家</font>
+> [Replit约1.1亿美元收购Cline](https://www.ithome.com/1/043/340.htm)
+> <font color="comment">以约1.1亿美元买下17人团队，创其最大规模收购。 · IT之家</font>
+> [机器人产品标识码国标正式发布](https://www.ithome.com/1/043/322.htm)
+> <font color="comment">机器人将有数字身份，相关国家标准正式落地。 · IT之家</font>
 
 **今日观察**
-<font color="comment">中美元首年内四次会晤成焦点，国内聚焦高校思政与粮食稳产，AI视频模型竞争升温。</font>
+<font color="comment">国际局势多点紧张，国内聚焦创新与太空能力，AI芯片与存储竞争升温。</font>

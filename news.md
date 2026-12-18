@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月17日 星期四</font>
+<font color="comment">12月18日 星期五</font>
 
 **国际**
-> [伊朗称4艘油轮在霍尔木兹海峡爆炸](https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml)
-> <font color="comment">伊朗宣布海峡通行管控进入新阶段，地区紧张局势升级。 · 中新网</font>
-> [俄乌大换俘3404人创纪录](https://www.chinanews.com.cn/gj/2026/12-17/10750120.shtml)
-> <font color="comment">双方完成大规模人员交换，特朗普女婿参与相关斡旋。 · 中新网</font>
-> [以军炮击联合国驻地致4死](https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml)
-> <font color="comment">叙利亚谴责袭击事件，地区局势进一步升级。 · 中新网</font>
-> [菲律宾部署逾1.2万警力应对弹劾裁决](https://www.chinanews.com.cn/gj/2026/12-17/10750194.shtml)
-> <font color="comment">首都地区加强安保，防范副总统莎拉弹劾案裁决引发动荡。 · 中新网</font>
-> [日本民众广岛集会抗议修订无核三原则](https://www.chinanews.com.cn/gj/2026/12-17/10750248.shtml)
-> <font color="comment">民众要求政府坚持无核三原则，反对相关修订企图。 · 中新网</font>
-> [尼泊尔泥石流灾害遇难人数超4000](https://www.chinanews.com.cn/gj/2026/12-17/10750078.shtml)
-> <font color="comment">8月灾害伤亡持续攀升，救援与善后工作面临严峻挑战。 · 中新网</font>
+> [日本拟今日通过新版安保三文件](https://www.chinanews.com.cn/gj/2026/12-18/10750846.shtml)
+> <font color="comment">文件进一步松绑军事限制，被指挑战二战后国际秩序 · 中新网</font>
+> [美参众两院推翻特朗普否决](https://www.chinanews.com.cn/gj/2026/12-18/10750740.shtml)
+> <font color="comment">国会要求公开更多爱泼斯坦案文件，与总统正面交锋 · 中新网</font>
+> [科学杂志评出年度十大科学突破](https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml)
+> <font color="comment">数学领域的人工智能革命位列榜首，引发学界关注 · 中新网</font>
+> [伊朗外长称伊美仍保持信息交换](https://www.chinanews.com.cn/gj/2026/12-18/10750871.shtml)
+> <font color="comment">双方尚无实质性谈判，沟通渠道维持但进展有限 · 中新网</font>
+> [日本11月核心CPI同比涨2.6%](https://www.chinanews.com.cn/gj/2026/12-18/10750868.shtml)
+> <font color="comment">为一年来最大涨幅，通胀压力持续影响日本经济 · 中新网</font>
+> [安理会致敬即将卸任的古特雷斯](https://www.chinanews.com.cn/gj/2026/12-18/10750805.shtml)
+> <font color="comment">联合国安理会肯定其任内工作，秘书长任期即将结束 · 中新网</font>
 
 **国内**
-> [习近平强调支持创新避免马太效应](https://www.chinanews.com.cn/gn/2026/12-17/10750228.shtml)
-> <font color="comment">在支持创新过程中注重公平，防止资源过度集中。 · 中新网</font>
-> [G20峰会闭幕 中美元首年内第四次会晤](https://www.chinanews.com.cn/gn/2026/12-17/10750198.shtml)
-> <font color="comment">峰会期间中美元首再次会晤，中美关系走向受关注。 · 中新网</font>
-> [国家太空领域两个中心挂牌运行](https://www.chinanews.com.cn/gn/2026/12-17/10750213.shtml)
-> <font color="comment">两个中心正式运行，推动太空领域能力建设。 · 中新网</font>
-> [我国核技术应用产业发展目标公布](https://www.chinanews.com.cn/gn/2026/12-17/10750279.shtml)
-> <font color="comment">明确核技术应用产业发展方向与阶段性目标。 · 中新网</font>
-> [全国耕地灌溉面积已超11亿亩](https://www.chinanews.com.cn/gn/2026/12-17/10750224.shtml)
-> <font color="comment">灌溉面积持续扩大，为粮食安全提供基础保障。 · 中新网</font>
-> [最高检发布未成年人保护公益诉讼案例](https://www.chinanews.com.cn/gn/2026/12-17/10750218.shtml)
-> <font color="comment">案例涉及督促整治违规医美等问题，强化未成年人保护。 · 中新网</font>
+> [中央农村工作会议在京召开](https://www.chinanews.com.cn/gn/2026/12-18/10750907.shtml)
+> <font color="comment">习近平对做好三农工作作出重要指示，部署明年任务 · 中新网</font>
+> [王沪宁将访问越南柬埔寨](https://www.chinanews.com.cn/gn/2026/12-18/10750912.shtml)
+> <font color="comment">此访旨在深化周边外交，推动双边关系进一步发展 · 中新网</font>
+> [5件涉黑恶案件依法宣判](https://www.chinanews.com.cn/gn/2026/12-18/10750928.shtml)
+> <font color="comment">严惩保护伞和关系网，彰显扫黑除恶常态化决心 · 中新网</font>
+> [机器人标识码国家标准明确原则](https://www.chinanews.com.cn/gn/2026/12-18/10750896.shtml)
+> <font color="comment">一机一码、三种形式，为机器人身份管理提供规范 · 中新网</font>
+> [气象灾害防御跨省协同立法将施行](https://www.chinanews.com.cn/gn/2026/12-18/10750890.shtml)
+> <font color="comment">全国首个四市协同立法实践成果，提升区域防灾能力 · 中新网</font>
+> [双江口水电站边建边发添动能](https://www.chinanews.com.cn/gn/2026/12-18/10750880.shtml)
+> <font color="comment">世界第一高坝实现边建边发，助力阿坝清洁能源发展 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月17日 星期四</font>
+<font color="comment">12月18日 星期五</font>
 
 **河南 · 洛阳**
-> [李强在安徽、河南调研](http://henan.people.com.cn/n2/2026/1217/c351638-41781326.html)
-> <font color="comment">国务院总理赴两省调研，了解经济社会发展情况。 · 人民网河南</font>
-> [近期河南部分地区仍有雨雪天气](https://www.news.cn/local/20261216/857939e3345f4ffab41dbc1a7315a8c6/c.html)
-> <font color="comment">气象部门提示关注雨雪天气带来的不利影响。 · 新华网河南</font>
-> [对外开放新格局 豫企出海迎哪些新变化](https://www.ha.chinanews.com.cn/news/hncj/2026/1217/72302.shtml)
-> <font color="comment">分析河南企业出海面临的新机遇与新变化。 · 中新网河南</font>
-> [行进中国丨烟火古城演绎文旅新图景](http://henan.people.com.cn/n2/2026/1216/c351638-41780271.html)
-> <font color="comment">古城文旅融合发展，展现烟火气与新图景。 · 人民网河南</font>
+> [11月份河南省经济运行情况公布](https://www.ha.chinanews.com.cn/news/hncj/2026/1218/72319.shtml)
+> <font color="comment">全省经济运行数据出炉，反映近期经济走势与态势 · 中新网河南</font>
+> [新建郑州南站工程取得关键进展](http://www.ha.news.cn/20261218/542e9e5738b44dbe8620fd7af4b8365d/c.html)
+> <font color="comment">相关工程建设推进顺利，为郑州枢纽扩容奠定基础 · 新华网河南</font>
+> [全省卫生与健康大会召开](http://www.ha.news.cn/20261218/6380d98a4c5c415dbd7a2ee220e2168f/c.html)
+> <font color="comment">周祖翼出席并讲话，部署全省卫生健康重点工作 · 新华网河南</font>
+> [东方红班列跑出中原开放加速度](http://henan.people.com.cn/n2/2026/1217/c351638-41782076.html)
+> <font color="comment">中欧班列持续开行，助力河南对外开放水平提升 · 人民网河南</font>
 
 **AI 科技**
-> [OpenAI自研芯片推理性能超过英伟达](https://www.qbitai.com/2026/12/517511.html)
-> <font color="comment">GPT参与芯片研发，自研芯片推理性能实现突破。 · 量子位</font>
-> [三星公布AI与通用内存路线图](https://www.ithome.com/1/043/332.htm)
-> <font color="comment">计划2030年前过渡到DDR6/LPDDR7，警告存储供应压力。 · IT之家</font>
-> [Replit约1.1亿美元收购Cline](https://www.ithome.com/1/043/340.htm)
-> <font color="comment">以约1.1亿美元买下17人团队，创其最大规模收购。 · IT之家</font>
-> [机器人产品标识码国标正式发布](https://www.ithome.com/1/043/322.htm)
-> <font color="comment">机器人将有数字身份，相关国家标准正式落地。 · IT之家</font>
+> [36B国产具身模型刷新榜单](https://www.qbitai.com/2026/12/517829.html)
+> <font color="comment">推理成本不到7分钱，现免费开放API供开发者使用 · 量子位</font>
+> [DeepSeek开源昇腾推理代码](https://www.qbitai.com/2026/12/517805.html)
+> <font color="comment">国产大模型反哺国产芯片，探索软硬件协同优化路径 · 量子位</font>
+> [Grok AI迎来下饺子式更新](https://www.ithome.com/1/043/981.htm)
+> <font color="comment">马斯克剧透三连发，4.8版本下周登场引关注 · IT之家</font>
+> [OpenAI Skydive创飞具身智能](https://www.qbitai.com/2026/12/517765.html)
+> <font color="comment">新进展引发行业讨论，宇树被指为关键参与者 · 量子位</font>
 
 **今日观察**
-<font color="comment">国际局势多点紧张，国内聚焦创新与太空能力，AI芯片与存储竞争升温。</font>
+<font color="comment">日本安保文件再松绑引关注，中央农村工作会议部署三农，国产AI模型与芯片协同提速。</font>

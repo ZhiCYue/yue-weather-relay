@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月19日 星期六</font>
+<font color="comment">12月20日 星期日</font>
 
 **国际**
-> [日本通过新版安保三文件](https://www.chinanews.com.cn/gj/2026/12-19/10751537.shtml)
-> <font color="comment">文件推动扩军，被指加剧地区紧张并引发多方批评。 · 中新网</font>
-> [俄外交部：将评估日本新版安保文件](https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml)
-> <font color="comment">俄方称日本开展新一轮军事化，将全面评估其安保文件。 · 中新网</font>
-> [韩国抗议日本安保文件独岛主张](https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml)
-> <font color="comment">韩方就日方新版安保文件中有关独岛的主张提出强烈抗议。 · 中新网</font>
-> [以计划给哈马斯设四个月解除武装期限](https://www.chinanews.com.cn/gj/2026/12-19/10751504.shtml)
-> <font color="comment">以色列政府拟设定四个月期限，要求哈马斯解除武装。 · 中新网</font>
-> [朝鲜劳动党九届中央委员会第三次扩大全会召开](https://www.chinanews.com.cn/gj/2026/12-19/10751463.shtml)
-> <font color="comment">金正恩主持会议，会议讨论党内相关议题。 · 中新网</font>
-> [巴西将再赴华发行人民币债券](https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml)
-> <font color="comment">巴西计划再次在中国市场发行人民币债券。 · 中新网</font>
+> [胡塞武装称将袭击沙特所有红海港口](https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml)
+> <font color="comment">该武装宣布扩大打击范围，红海航运安全风险上升。 · 中新网</font>
+> [莫斯科市中心餐厅突发火灾](https://www.chinanews.com.cn/gj/2026/12-20/10751888.shtml)
+> <font color="comment">事发时138人在场，含66名儿童，9人被送医。 · 中新网</font>
+> [日本新版安保三文件引争议](https://www.chinanews.com.cn/gj/2026/12-20/10751867.shtml)
+> <font color="comment">民众抗议扩军，担忧增税挤压民生。 · 中新网</font>
+> [法国7.3万人参与节前示威游行](https://www.chinanews.com.cn/gj/2026/12-20/10751836.shtml)
+> <font color="comment">内政部通报参与人数，游行发生在节日假期前。 · 中新网</font>
+> [俄军方医院火灾致7名军人死亡](https://www.chinanews.com.cn/gj/2026/12-20/10751854.shtml)
+> <font color="comment">俄罗斯一处军方医院发生火灾，造成军人死亡。 · 中新网</font>
+> [美军再打击贩毒船累计致256人死亡](https://www.chinanews.com.cn/gj/2026/12-20/10751840.shtml)
+> <font color="comment">美军在东太平洋再次行动，累计死亡人数至少256人。 · 中新网</font>
 
 **国内**
-> [中央经济工作会议强调统筹近中远期问题](https://www.chinanews.com.cn/gn/2026/12-19/10751513.shtml)
-> <font color="comment">会议提出统筹近中远期问题，部署经济工作。 · 中新网</font>
-> [四部门约谈哈尔滨市政府主要负责人](https://www.chinanews.com.cn/gn/2026/12-19/10751518.shtml)
-> <font color="comment">国务院食安办等四部门就食品安全问题约谈哈尔滨市政府主要负责人。 · 中新网</font>
-> [前三季度检察机关起诉医保骗保犯罪3200余人](https://www.chinanews.com.cn/gn/2026/12-19/10751546.shtml)
-> <font color="comment">检察机关前三季度起诉医保骗保犯罪3200余人。 · 中新网</font>
-> [中国成功发射遥感五十号05星](https://www.chinanews.com.cn/gn/2026/12-19/10751478.shtml)
-> <font color="comment">中国成功发射遥感五十号05星，卫星进入预定轨道。 · 中新网</font>
-> [习近平以三个“始终有利于”标定人工智能方向](https://www.chinanews.com.cn/gn/2026/12-19/10751466.shtml)
-> <font color="comment">习近平主席以三个“始终有利于”标定人工智能发展前进方向。 · 中新网</font>
-> [习近平出席二十国集团领导人迈阿密峰会纪实](https://www.chinanews.com.cn/gn/2026/12-19/10751464.shtml)
-> <font color="comment">习近平主席出席二十国集团领导人迈阿密峰会。 · 中新网</font>
+> [朱杨柱连续在轨突破200天](https://www.chinanews.com.cn/gn/2026/12-20/10751905.shtml)
+> <font color="comment">神二十四乘组在轨工作顺利，航天员驻留时间创新高。 · 中新网</font>
+> [习近平拓展全球伙伴关系](https://www.chinanews.com.cn/gn/2026/12-20/10751848.shtml)
+> <font color="comment">促共识、谋共赢，推动全球伙伴关系网络建设。 · 中新网</font>
+> [中国建成世界最大强流质子加速器](https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml)
+> <font color="comment">世界最大规模强流质子超导直线加速器建成。 · 中新网</font>
+> [2026年中美元首互动的重要时刻](https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml)
+> <font color="comment">战略引领下，中美元首互动成为年度外交关键节点。 · 中新网</font>
+> [世界人工智能合作组织实体化运行](https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml)
+> <font color="comment">王毅宣布该组织正式投入实体化运行。 · 中新网</font>
+> [习近平出席G20峰会纪实](https://www.chinanews.com.cn/gn/2026/12-19/10751767.shtml)
+> <font color="comment">时政纪录片记录习近平赴美出席二十国集团峰会。 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月19日 星期六</font>
+<font color="comment">12月20日 星期日</font>
 
 **河南 · 洛阳**
-> [11月份河南省经济运行情况公布](http://henan.people.com.cn/n2/2026/1218/c351638-41782419.html)
-> <font color="comment">河南省公布11月份经济运行情况，主要指标数据发布。 · 人民网河南</font>
-> [河南省卫生与健康大会召开](http://henan.people.com.cn/n2/2026/1218/c351638-41782426.html)
-> <font color="comment">河南省卫生与健康大会召开，部署卫生健康工作。 · 人民网河南</font>
-> [河南首个水运类海关监管作业场所通过验收](https://www.chinanews.com.cn/cj/2026/12-18/10750958.shtml)
-> <font color="comment">河南首个水运类海关监管作业场所通过验收。 · 中新网河南</font>
-> [省委召开中央驻豫单位座谈会](http://www.ha.news.cn/20261219/d1588f15003b4651a312d6c37acd5061/c.html)
-> <font color="comment">河南省委召开中央驻豫单位座谈会，听取意见建议。 · 新华网河南</font>
+> [河南连续10年粮食超1300亿斤](https://www.news.cn/politics/20261220/275910e4c7af498dadfd26574506a700/c.html)
+> <font color="comment">解码中原粮仓丰收密码，粮食产量保持高位。 · 新华网河南</font>
+> [郑州国际少林武术大赛开赛](http://www.ha.news.cn/20261220/6ec39cee234c4159a5b17d1871ab13e4/c.html)
+> <font color="comment">第十四届赛事在郑州开幕，2000余名选手以武会友。 · 新华网河南</font>
+> [2026乡村振兴与产业发展大会开幕](https://www.news.cn/politics/20261219/a9339f97cbc344c296741d5732f965e0/c.html)
+> <font color="comment">大会聚焦乡村振兴与产业发展，在河南举行。 · 新华网河南</font>
+> [河南交警多部门联动战冰雪保畅通](https://www.chinanews.com.cn/sh/2026/12-19/10751552.shtml)
+> <font color="comment">不惧风雪，多部门联动保障道路通行。 · 中新网河南</font>
 
 **AI 科技**
-> [MiniMax发布金融AI「终极考卷」](https://www.qbitai.com/2026/12/517972.html)
-> <font color="comment">MiniMax发布金融AI评测，40位专家联手共创。 · 量子位</font>
-> [OpenAI AI安全部门大洗牌](https://www.ithome.com/1/044/483.htm)
-> <font color="comment">OpenAI AI安全部门高管与研究员闹翻，首席研究官接管。 · IT之家</font>
-> [OpenAI携手Etched芯片提升解码速度](https://www.ithome.com/1/044/481.htm)
-> <font color="comment">OpenAI与Etched芯片合作，DeepSeek-V3.1解码速度最高提升116%。 · IT之家</font>
-> [腾讯WorkBuddy接入千问Qwen4-Max](https://www.ithome.com/1/044/423.htm)
-> <font color="comment">腾讯WorkBuddy接入阿里最新一代千问大模型，未来面向所有用户开放。 · IT之家</font>
+> [谷歌发布新一代Gemini模型](https://www.qbitai.com/2026/12/517989.html)
+> <font color="comment">新模型为并行开发而生，面向开发者推出。 · 量子位</font>
+> [Anthropic限制外部用户用Claude研究预训练](https://www.ithome.com/1/044/706.htm)
+> <font color="comment">限制措施引发科技界人士反对。 · IT之家</font>
+> [中国AI核心产业规模将达2.1万亿元](https://www.ithome.com/1/044/694.htm)
+> <font color="comment">赛迪顾问预测中国AI核心产业规模持续扩大。 · IT之家</font>
+> [OpenAI称又攻克一道千禧年大奖难题](https://www.ithome.com/1/044/681.htm)
+> <font color="comment">继黎曼猜想后，OpenAI宣称再获数学突破。 · IT之家</font>
 
 **今日观察**
-<font color="comment">日本新版安保文件引发周边多方批评，国内聚焦中央经济工作会议与AI前沿动向。</font>
+<font color="comment">国际安全与冲突风险上升，中国推进航天与AI合作，河南粮食与赛事并进。</font>

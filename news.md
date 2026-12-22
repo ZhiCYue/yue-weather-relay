@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月21日 星期一</font>
+<font color="comment">12月22日 星期二</font>
 
 **国际**
-> [马科斯提名索托任菲律宾副总统](https://www.chinanews.com.cn/gj/2026/12-21/10752305.shtml)
-> <font color="comment">菲律宾总统马科斯提名参议员索托出任副总统，引发外界关注。 · 中新网</font>
-> [哥伦比亚中西部武装袭击致8人死亡](https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml)
-> <font color="comment">袭击造成8人死亡，其中包括2名未成年人，当地安全形势引发担忧。 · 中新网</font>
-> [以防长称将给哈马斯三个月解除武装](https://www.chinanews.com.cn/gj/2026/12-21/10752195.shtml)
-> <font color="comment">以色列国防部长表示将给哈马斯三个月时间解除武装，局势仍紧张。 · 中新网</font>
-> [伊拉克领海油轮遭无人机袭击](https://www.chinanews.com.cn/gj/2026/12-21/10752194.shtml)
-> <font color="comment">一艘油轮在伊拉克领海遭不明来源无人机袭击，事件原因待查。 · 中新网</font>
-> [乌军证实打击克里米亚大桥](https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml)
-> <font color="comment">乌军证实对克里米亚大桥发动打击，导致铁路运输中断。 · 中新网</font>
-> [日本扩军备武引发担忧](https://www.chinanews.com.cn/gj/2026/12-21/10752300.shtml)
-> <font color="comment">日本扩军备武引发担忧，被指和平与民生走向崩溃的亡国之路。 · 中新网</font>
+> [厄瓜多尔马纳维省泥石流死亡人数升至20人](https://www.chinanews.com.cn/gj/2026/12-22/10752858.shtml)
+> <font color="comment">灾害造成人员伤亡，当地救援与善后工作仍在进行。 · 中新网</font>
+> [苏丹西南部无人机袭击已致43人死亡](https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml)
+> <font color="comment">袭击造成大量人员死亡，当地安全局势持续恶化。 · 中新网</font>
+> [金正恩：朝鲜进入应对最新威胁的战备态势](https://www.chinanews.com.cn/gj/2026/12-22/10752737.shtml)
+> <font color="comment">朝方要求部队保持高度戒备，应对地区安全形势变化。 · 中新网</font>
+> [以色列新总理将与特朗普会晤](https://www.chinanews.com.cn/gj/2026/12-22/10752696.shtml)
+> <font color="comment">双方预计讨论伊朗和加沙问题，地区局势受关注。 · 中新网</font>
+> [安理会通过决议推荐波拉德为联合国代理秘书长](https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml)
+> <font color="comment">安理会通过决议，向联大推荐波拉德出任代理秘书长。 · 中新网</font>
+> [美星舰第16次试飞 发射塔成功捕获助推器](https://www.chinanews.com.cn/gj/2026/12-22/10752670.shtml)
+> <font color="comment">试飞再次验证助推器回收技术，星舰项目持续推进。 · 中新网</font>
 
 **国内**
-> [两部门下达36.6亿元保障受灾群众过冬](https://www.chinanews.com.cn/gn/2026/12-21/10752298.shtml)
-> <font color="comment">两部门下达36.6亿元资金，全力保障受灾群众安全温暖过冬。 · 中新网</font>
-> [中国成功发射卫星互联网低轨32组卫星](https://www.chinanews.com.cn/gn/2026/12-21/10752295.shtml)
-> <font color="comment">中国成功发射卫星互联网低轨32组卫星，推进卫星互联网建设。 · 中新网</font>
-> [甘肃会宁5.8级地震抗震救灾见闻](https://www.chinanews.com.cn/gn/2026/12-21/10752276.shtml)
-> <font color="comment">甘肃会宁发生5.8级地震，当地在风雪中开展抗震救灾工作。 · 中新网</font>
-> [上海警方查获万余盒回流药](https://www.chinanews.com.cn/gn/2026/12-21/10752303.shtml)
-> <font color="comment">上海警方严打医保诈骗，查获万余盒回流药，维护医保基金安全。 · 中新网</font>
-> [汉语盘点2026揭晓年度字词](https://www.chinanews.com.cn/gn/2026/12-21/10752251.shtml)
-> <font color="comment">汉语盘点2026活动揭晓年度字词，反映年度社会语言热点。 · 中新网</font>
-> [中国以高质量发展为世界提供稳定性](https://www.chinanews.com.cn/gn/2026/12-21/10752242.shtml)
-> <font color="comment">中国以自身高质量发展为世界提供稳定性，展现大国担当。 · 中新网</font>
+> [中央政治局常委会部署甘肃会宁抗震救灾](https://www.chinanews.com.cn/gn/2026/12-22/10752856.shtml)
+> <font color="comment">习近平总书记主持会议，研究部署抗震救灾各项工作。 · 中新网</font>
+> [前11个月跨区域人员流动量达622.8亿人次](https://www.chinanews.com.cn/gn/2026/12-22/10752869.shtml)
+> <font color="comment">四项指标创新高，反映人员流动和出行需求持续恢复。 · 中新网</font>
+> [新时代文物追索返还成果展在北京开幕](https://www.chinanews.com.cn/gn/2026/12-22/10752866.shtml)
+> <font color="comment">展览集中展示文物追索返还成果，李书磊出席并致辞。 · 中新网</font>
+> [国家医保局优化创新药价格形成机制](https://www.chinanews.com.cn/gn/2026/12-22/10752830.shtml)
+> <font color="comment">通过完善价格机制，推动好药更快惠及患者。 · 中新网</font>
+> [新疆生产建设兵团原副司令员李旭被公诉](https://www.chinanews.com.cn/gn/2026/12-22/10752827.shtml)
+> <font color="comment">李旭涉嫌犯罪被依法提起公诉，案件进入司法程序。 · 中新网</font>
+> [贵州省2名县处级干部被开除党籍和公职](https://www.chinanews.com.cn/gn/2026/12-22/10752862.shtml)
+> <font color="comment">两名干部因违纪违法被严肃处理，释放从严信号。 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月21日 星期一</font>
+<font color="comment">12月22日 星期二</font>
 
 **河南 · 洛阳**
-> [河南连续10年粮食产量超1300亿斤](https://www.news.cn/politics/20261220/275910e4c7af498dadfd26574506a700/c.html)
-> <font color="comment">河南连续10年粮食产量超1300亿斤，解码中原粮仓丰收密码。 · 新华网河南</font>
-> [河南印发加快新一代通信网建设方案](https://www.ha.chinanews.com.cn/news/hnxw/2026/1221/72359.shtml)
-> <font color="comment">河南印发加快新一代通信网建设实施方案，推动通信基础设施升级。 · 中新网河南</font>
-> [第十四届郑州国际少林武术大赛开赛](http://www.ha.news.cn/20261220/6ec39cee234c4159a5b17d1871ab13e4/c.html)
-> <font color="comment">第十四届中国郑州国际少林武术大赛开赛，展示少林武术魅力。 · 新华网河南</font>
-> [河南乡村振兴产销一线观察](https://www.news.cn/20261220/a4adbcfc1c6f43dcac8500545bdc28df/c.html)
-> <font color="comment">河南土特产成为致富新密码，乡村振兴产销一线呈现新活力。 · 新华网河南</font>
+> [数字焕彩伊阙 光影联通古今](http://henan.people.com.cn/n2/2026/1221/c351638-41785156.html)
+> <font color="comment">洛阳以数字光影技术展示伊阙文化，推动文旅融合。 · 人民网河南</font>
+> [420吨钢桁梁空中跨越京广郑太干线](http://henan.people.com.cn/n2/2026/1221/c378397-41785399.html)
+> <font color="comment">大型钢桁梁完成空中跨越施工，保障铁路干线运行。 · 人民网河南</font>
+> [省委召开省直单位工作汇报会](http://www.ha.news.cn/20261222/5665ff1c47a04c359a0be06c88a684be/c.html)
+> <font color="comment">周祖翼主持会议并讲话，王陆进出席，部署相关工作。 · 新华网河南</font>
+> [11月份全省金融运行情况发布](http://www.ha.news.cn/20261222/02cc4dc9513b4745a978ff3e9bf2dc60/c.html)
+> <font color="comment">河南公布当月金融运行数据，反映信贷与资金面情况。 · 新华网河南</font>
 
 **AI 科技**
-> [端侧AI撞线前夜已至](https://www.qbitai.com/2026/12/518200.html)
-> <font color="comment">面壁姚远在MEET2027分享端侧AI发展趋势，行业临近关键节点。 · 量子位</font>
-> [紫东太初给出AI4S新实践](https://www.qbitai.com/2026/12/518027.html)
-> <font color="comment">多模态大模型如何重塑科学研究，紫东太初展示AI4S新实践。 · 量子位</font>
-> [美团推出小美App并上线AI钱包](https://www.ithome.com/1/044/998.htm)
-> <font color="comment">美团推出全新小美App，打通比价下单履约全流程并上线AI钱包。 · IT之家</font>
-> [Anthropic旗下Bun 1.5发布](https://www.ithome.com/1/044/931.htm)
-> <font color="comment">Bun 1.5新增提前编译，Claude Code内存和CPU占用均大降40%。 · IT之家</font>
+> [Claude 5.6连发两弹 编程双超GPT-6.3 Astra](https://www.qbitai.com/2026/12/518477.html)
+> <font color="comment">新模型在编程能力上超过对手，重夺基础模型领先位置。 · 量子位</font>
+> [GPT-Ada新模型发布 奥特曼称非常强大](https://www.ifanr.com/1703472)
+> <font color="comment">新模型引发AI圈关注，奥特曼对其能力给予高度评价。 · 爱范儿</font>
+> [报告：万亿市场实际收入38亿 具身智能泡沫几何](https://www.qbitai.com/2026/12/518687.html)
+> <font color="comment">报告揭示具身智能市场预期与实际收入之间的差距。 · 量子位</font>
+> [印度首款自主设计制造量子芯片发布](https://www.ithome.com/1/045/564.htm)
+> <font color="comment">该芯片为10量子比特，标志印度量子计算取得进展。 · IT之家</font>
 
 **今日观察**
-<font color="comment">国际局势多点紧张，国内救灾与航天并进，河南粮食与通信建设稳步推进，AI应用加速落地。</font>
+<font color="comment">国内聚焦抗震救灾与民生政策，国际关注地区冲突与联合国人事，科技领域大模型竞争升温。</font>

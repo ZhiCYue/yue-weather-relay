@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月23日 星期三</font>
+<font color="comment">12月24日 星期四</font>
 
 **国际**
-> [克林特·伊斯特伍德去世 终年96岁](https://www.chinanews.com.cn/gj/2026/12-23/10753357.shtml)
-> <font color="comment">美国知名演员、导演伊斯特伍德去世，终年96岁。 · 中新网</font>
-> [特朗普与以色列新总理首次会晤](https://www.chinanews.com.cn/gj/2026/12-23/10753385.shtml)
-> <font color="comment">双方谈及伊朗、加沙问题，特朗普还收到特殊礼物。 · 中新网</font>
-> [巴西就军政府迫害中国公民正式道歉](https://www.chinanews.com.cn/gj/2026/12-23/10753398.shtml)
-> <font color="comment">巴西就1964年军政府时期9名中国公民遭迫害正式道歉。 · 中新网</font>
-> [日本反核团体抗议新版安保三文件](https://www.chinanews.com.cn/gj/2026/12-23/10753407.shtml)
-> <font color="comment">日本反核团体要求政府立即撤回新版安保三文件。 · 中新网</font>
-> [日本防卫预算将连续第15年创新高](https://www.chinanews.com.cn/gj/2026/12-23/10753288.shtml)
-> <font color="comment">日本防卫预算将连续第15年创新高。 · 中新网</font>
-> [日本东京一列车突发脱轨事故](https://www.chinanews.com.cn/gj/2026/12-23/10753272.shtml)
-> <font color="comment">东京一列车突发脱轨事故，已致4人受伤。 · 中新网</font>
+> [特朗普：俄乌圣诞停火已生效](https://www.chinanews.com.cn/gj/2026/12-24/10754062.shtml)
+> <font color="comment">特朗普表示期待双方全面履行停火承诺，局势走向仍待观察。 · 中新网</font>
+> [阿富汗称对巴基斯坦发动报复性空袭](https://www.chinanews.com.cn/gj/2026/12-24/10754014.shtml)
+> <font color="comment">阿方称此次行动系报复性打击，两国边境紧张局势进一步升级。 · 中新网</font>
+> [巴西谴责美国威胁对古巴动武言论](https://www.chinanews.com.cn/gj/2026/12-24/10754015.shtml)
+> <font color="comment">巴西外交部公开表态，反对美方相关言论，呼吁地区保持和平。 · 中新网</font>
+> [日媒曝光美军驻留经费日方负担全貌](https://www.chinanews.com.cn/gj/2026/12-24/10754043.shtml)
+> <font color="comment">报道披露日方承担总额约1.66万亿日元，分摊结构引发关注。 · 中新网</font>
+> [朝鲜备忘录揭批日本转向战争国家](https://www.chinanews.com.cn/gj/2026/12-24/10754044.shtml)
+> <font color="comment">朝方指日本加速军事扩张，批评其新军国主义危险意图。 · 中新网</font>
+> [法国2027年举债规模预计达3400亿欧元](https://www.chinanews.com.cn/gj/2026/12-24/10753898.shtml)
+> <font color="comment">法国财政压力持续加大，举债规模预计创下新高。 · 中新网</font>
 
 **国内**
-> [习近平对全国老干部工作作出重要指示](https://www.chinanews.com.cn/gn/2026/12-23/10753414.shtml)
-> <font color="comment">习近平就全国老干部工作作出重要指示。 · 中新网</font>
-> [王沪宁对柬埔寨进行正式友好访问](https://www.chinanews.com.cn/gn/2026/12-23/10753394.shtml)
-> <font color="comment">王沪宁对柬埔寨进行正式友好访问。 · 中新网</font>
-> [滇中引水工程昆明段全线贯通](https://www.chinanews.com.cn/gn/2026/12-23/10753445.shtml)
-> <font color="comment">滇中引水工程昆明段全线贯通。 · 中新网</font>
-> [第172次湄公河联合巡逻执法行动启动](https://www.chinanews.com.cn/gn/2026/12-23/10753410.shtml)
-> <font color="comment">第172次中老缅泰湄公河联合巡逻执法行动今日启动。 · 中新网</font>
-> [国台办回应台南设安倍晋三铜像](https://www.chinanews.com.cn/gn/2026/12-23/10753406.shtml)
-> <font color="comment">国台办称“媚日卖台”注定失败。 · 中新网</font>
-> [安全生产治本攻坚三年行动发现隐患302万项](https://www.chinanews.com.cn/gn/2026/12-23/10753372.shtml)
-> <font color="comment">安全生产治本攻坚三年行动累计发现重大事故隐患302万项。 · 中新网</font>
+> [中美就吉隆坡经贸磋商安排延期达成共识](https://www.chinanews.com.cn/gn/2026/12-24/10754035.shtml)
+> <font color="comment">双方同意将联合安排延期，为后续经贸沟通保留空间。 · 中新网</font>
+> [住建部：努力稳住房地产市场](https://www.chinanews.com.cn/gn/2026/12-24/10754036.shtml)
+> <font color="comment">住房城乡建设部明确表态，推动房地产市场平稳健康发展。 · 中新网</font>
+> [我国今年实施城市更新项目近4.8万个](https://www.chinanews.com.cn/gn/2026/12-24/10754049.shtml)
+> <font color="comment">城市更新项目数量可观，老旧小区改造等持续推进。 · 中新网</font>
+> [2026年全年粮食收购量达4亿吨](https://www.chinanews.com.cn/gn/2026/12-24/10754024.shtml)
+> <font color="comment">粮食收购规模保持高位，市场供应和储备基础稳固。 · 中新网</font>
+> [一渔船在辽宁锦州海域翻扣7人失联](https://www.chinanews.com.cn/gn/2026/12-24/10754053.shtml)
+> <font color="comment">事发后搜救工作展开，失联人员情况仍待进一步确认。 · 中新网</font>
+> [全国发电装机容量达42亿千瓦](https://www.chinanews.com.cn/gn/2026/12-24/10754009.shtml)
+> <font color="comment">截至11月底同比增长10.8%，能源供应能力持续增强。 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月23日 星期三</font>
+<font color="comment">12月24日 星期四</font>
 
 **河南 · 洛阳**
-> [以龙门石窟为范本 河南加大石窟寺保护](https://www.chinanews.com.cn/cul/2026/12-22/10753154.shtml)
-> <font color="comment">河南以龙门石窟为范本，加大石窟寺保护力度。 · 中新网河南</font>
-> [河南培育钻石自动化切磨示范线具备产业化条件](http://www.ha.news.cn/20261223/7841b069c76b44ba802a19f3d8b31e8f/c.html)
-> <font color="comment">河南省培育钻石自动化切磨示范线具备产业化落地条件。 · 新华网河南</font>
-> [好品中国｜一碗河洛汤，文脉烟火长](http://henan.people.com.cn/n2/2026/1222/c351638-41786045.html)
-> <font color="comment">一碗河洛汤承载文脉与烟火气。 · 人民网河南</font>
-> [河南老君山：冬至食俗暖山间](https://www.chinanews.com.cn/tp/2026/12-22/10752960.shtml)
-> <font color="comment">老君山冬至食俗暖山间。 · 中新网河南</font>
+> [郑州国际陆港至青岛港海铁联运班列开通](https://www.chinanews.com.cn/cj/2026/12-23/10753666.shtml)
+> <font color="comment">班列正式开通，为河南出海通道和双向开放提供新支撑。 · 中新网河南</font>
+> [河南郑州机器人全产业链加速成型](https://www.news.cn/photo/20261223/b227aa452f294ba7a5b96b6e0f59bbea/c.html)
+> <font color="comment">郑州机器人产业集聚发展，产业链条不断完善。 · 新华网河南</font>
+> [周祖翼到焦作市调研](http://henan.people.com.cn/n2/2026/1224/c351638-41788076.html)
+> <font color="comment">调研聚焦当地发展情况，推动相关工作落实。 · 人民网河南</font>
+> [河南内黄冬闲人不闲家门口就业稳增收](http://www.ha.news.cn/20261223/1fbf917001e74e98b01a7d7472a9216a/c.html)
+> <font color="comment">当地利用冬闲时节组织就业，帮助群众稳定增加收入。 · 新华网河南</font>
 
 **AI 科技**
-> [西湖大学用阿里AI研发帕金森新药获FDA许可](https://www.qbitai.com/2026/12/518946.html)
-> <font color="comment">西湖大学用阿里AI研发帕金森新药，获FDA人体试验许可。 · 量子位</font>
-> [国产125B模型多项评测超越GPT-6.2 Astra](https://www.qbitai.com/2026/12/518952.html)
-> <font color="comment">AGI生命科学决战打响，国产125B模型多项评测超越GPT-6.2 Astra。 · 量子位</font>
-> [OpenAI最强网安AI几乎无人干预攻破路由器](https://www.ithome.com/1/046/191.htm)
-> <font color="comment">OpenAI最强网安AI GPT-6.2 Cyber几乎无人干预攻破路由器系统。 · IT之家</font>
-> [李飞飞团队发布Martel 一分钟造可编辑三维世界](https://www.ithome.com/1/046/182.htm)
-> <font color="comment">李飞飞团队发布Martel，不靠写代码建3D，一分钟造出可编辑三维世界。 · IT之家</font>
+> [腾讯混元发布Hy4.1 flash模型](https://www.ithome.com/1/046/799.htm)
+> <font color="comment">相比上一版本提速25%，价格保持不变，主打效率提升。 · IT之家</font>
+> [微软Win11 AI+ PC更换底层模型](https://www.ithome.com/1/046/812.htm)
+> <font color="comment">参数量缩小39.47%，上下文长度增加814.29%。 · IT之家</font>
+> [鸿海川崎重工合资设立AI机器人企业](https://www.ithome.com/1/046/803.htm)
+> <font color="comment">初期聚焦标准半人形机器人，布局机器人产业。 · IT之家</font>
+> [Epoch AI：笔记本可跑模型落后前沿11个月](https://www.ithome.com/1/046/801.htm)
+> <font color="comment">开放权重模型与最前沿模型存在明显代差。 · IT之家</font>
 
 **今日观察**
-<font color="comment">国际聚焦日本安保动向与美以互动，国内推进老干部工作与重大工程，AI领域新药与模型突破频出。</font>
+<font color="comment">国际聚焦俄乌停火与地区冲突，国内稳楼市、保粮安，AI模型与机器人产业加速落地。</font>

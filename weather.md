@@ -1,14 +1,14 @@
 # 天气早报
-<font color="comment">12月24日 星期四　北京 · 合肥 · 洛阳</font>
+<font color="comment">12月25日 星期五　北京 · 合肥 · 洛阳</font>
 
-> **北京**　阴　<font color="info">-4° ~ 0°</font>
-> 东北风 2级　空气 <font color="warning">重度污染 260</font>
+> **北京**　阴　<font color="info">-10° ~ -1°</font>
+> 西北风 4级　空气 良 62
 
-> **合肥**　阴　<font color="info">3° ~ 7°</font>
-> 北风 2级　空气 轻度污染 121
+> **合肥**　阴　<font color="info">-2° ~ 6°</font>
+> 西北风 4级　空气 良 85
 
-> **洛阳**　阴　<font color="info">-2° ~ 9°</font>
-> 西风 3级　空气 轻度污染 144
+> **洛阳**　多云　<font color="info">-2° ~ 4°</font>
+> 西北风 4级　空气 优 35
 
-**今日提示**　今早北京重度污染且气温低至-4°C，出行请戴口罩并注意保暖；合肥、洛阳轻度污染，洛阳温差大注意添衣。
+**今日提示**　今晨三城均刮4级西北风，北京最低-10°C最冷，出行注意防风保暖，合肥洛阳也需添衣。
 <font color="comment">数据来源 Open-Meteo · 空气质量按国标 HJ 633 估算</font>

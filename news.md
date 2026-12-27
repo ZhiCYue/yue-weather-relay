@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月26日 星期六</font>
+<font color="comment">12月27日 星期日</font>
 
 **国际**
-> [普京签署总统令征召28.6万人入伍](https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml)
-> <font color="comment">俄方启动新一轮征兵，规模达28.6万人，引发外界关注。 · 中新网</font>
-> [日本防卫预算连续第15年创新高](https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml)
-> <font color="comment">预算再创新高，暴露日本“再军事化”野心，引发多方批评。 · 中新网</font>
-> [胡塞武装称也门两港口遭沙特空袭](https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml)
-> <font color="comment">也门两处港口遭空袭，地区局势持续紧张。 · 中新网</font>
-> [柬埔寨多家银行系统遭入侵](https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml)
-> <font color="comment">国家银行实施临时转账限额，以应对网络安全事件。 · 中新网</font>
-> [厄瓜多尔北部沿海强降雨致8人死亡](https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml)
-> <font color="comment">强降雨引发灾害，已造成8人死亡，当地展开救援。 · 中新网</font>
-> [马来西亚2026年预计迎来17家新航空公司](https://www.chinanews.com.cn/gj/2026/12-25/10755042.shtml)
-> <font color="comment">着力打造亚太航空枢纽，航空市场加速扩张。 · 中新网</font>
+> [普京签令征召28.6万俄公民服役](https://www.chinanews.com.cn/gj/2026/12-27/10755529.shtml)
+> <font color="comment">俄方宣布新一轮征兵，规模为近年较大一次。 · 中新网</font>
+> [沙特拦截胡塞武装巡航导弹致2死24伤](https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml)
+> <font color="comment">导弹被拦截后仍造成人员伤亡，地区局势持续紧张。 · 中新网</font>
+> [以军称打死黎真主党武装总参谋长](https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml)
+> <font color="comment">以方宣布在军事行动中击毙该组织高级指挥官。 · 中新网</font>
+> [巴西南部一养老院火灾致14人死亡](https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml)
+> <font color="comment">火灾造成多名老人遇难，事故原因仍在调查。 · 中新网</font>
+> [日本2027财年防卫预算再创新高](https://www.chinanews.com.cn/gj/2026/12-26/10755301.shtml)
+> <font color="comment">预算连年攀升，民众集会抗议扩军备武。 · 中新网</font>
+> [美国涉芯片出口管制法案威胁全球供应链](https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml)
+> <font color="comment">全球媒体关注法案对芯片产业链稳定的冲击。 · 中新网</font>
 
 **国内**
-> [子弹库战国帛书第一卷回归祖国](https://www.chinanews.com.cn/gn/2026/12-26/10755210.shtml)
-> <font color="comment">三卷合璧，流失海外的珍贵文物重回祖国怀抱。 · 中新网</font>
-> [华南地区最长公路隧道建成通车](https://www.chinanews.com.cn/gn/2026/12-26/10755212.shtml)
-> <font color="comment">隧道建成通车，改善华南地区交通通行条件。 · 中新网</font>
-> [推动经济持续向新向优向好发展](https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml)
-> <font color="comment">部署2027年经济工作，强调稳中求进。 · 中新网</font>
-> [时政特稿｜2026：历史坐标上的开局之年](https://www.chinanews.com.cn/gn/2026/12-26/10755136.shtml)
-> <font color="comment">回顾2026年开局之年的关键节点与历史意义。 · 中新网</font>
-> [一次次太空往返见证中国航天开放与突破](https://www.chinanews.com.cn/gn/2026/12-26/10755158.shtml)
-> <font color="comment">年终特稿梳理中国航天多次太空往返的开放与突破。 · 中新网</font>
-> [青海海东市政协原一级巡视员赵宁军被查](https://www.chinanews.com.cn/gn/2026/12-26/10755140.shtml)
-> <font color="comment">赵宁军涉嫌严重违纪违法，正接受审查调查。 · 中新网</font>
+> [习近平2026外交足迹](https://www.chinanews.com.cn/gn/2026/12-27/10755473.shtml)
+> <font color="comment">梳理全年元首外交活动，展现中国外交布局。 · 中新网</font>
+> [海上一箭12星 吉利星座07组卫星发射成功](https://www.chinanews.com.cn/gn/2026/12-27/10755511.shtml)
+> <font color="comment">中国在海上平台一次发射十二颗卫星入轨。 · 中新网</font>
+> [中国成功发射遥感五十六号04-09星](https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml)
+> <font color="comment">多颗遥感卫星顺利入轨，服务国土监测等领域。 · 中新网</font>
+> [最高法发布商标注册与保护指导性案例](https://www.chinanews.com.cn/gn/2026/12-27/10755507.shtml)
+> <font color="comment">以典型案例统一涉商标案件审判标准。 · 中新网</font>
+> [海军四川舰试验稳步推进](https://www.chinanews.com.cn/gn/2026/12-27/10755462.shtml)
+> <font color="comment">新型舰艇创新设计带来新能力，试验有序开展。 · 中新网</font>
+> [仓颉输入法发明人朱邦复离世](https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml)
+> <font color="comment">中文输入法先驱逝世，享年89岁。 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月26日 星期六</font>
+<font color="comment">12月27日 星期日</font>
 
 **河南 · 洛阳**
-> [省委经济工作会议在郑召开](http://www.ha.news.cn/20261226/33c0b5960aaa49a7a5dece4498a625cd/c.html)
-> <font color="comment">会议部署河南经济工作，明确稳中求进方向。 · 新华网河南</font>
-> [平陆运河通航百日：瞰变迁 览新颜](http://henan.people.com.cn/n2/2026/1225/c351638-41789346.html)
-> <font color="comment">通航百日，运河沿线面貌焕新，展现发展变迁。 · 人民网河南</font>
-> [河南三门峡：冬日黄河湿地飞鸟翔集](https://www.news.cn/photo/20261225/1381ebb5fba649b388890bbb53f9d2d5/c.html)
-> <font color="comment">冬日黄河湿地候鸟聚集，生态景观吸引关注。 · 新华网河南</font>
-> [河南西峡：数智赋能网格治理](https://www.ha.chinanews.com.cn/news/dfxw/2026/1225/72454.shtml)
-> <font color="comment">以数智技术赋能基层网格治理，提升治理效能。 · 中新网河南</font>
+> [河南省委经济工作会议在郑州召开](http://henan.people.com.cn/n2/2026/1226/c351638-41790544.html)
+> <font color="comment">会议部署全省明年经济工作重点任务。 · 人民网河南</font>
+> [全省市厅级主要领导干部研讨班举行](http://www.ha.news.cn/20261227/97dd9dc0766940c39c83804e7c89ebb4/c.html)
+> <font color="comment">围绕学习贯彻党的二十届五中全会精神开展研讨。 · 新华网河南</font>
+> [贾湖先民驯养家畜之地做大宠物经济](https://www.news.cn/20261226/a577c2907a27423f87f576479cff6c8c/c.html)
+> <font color="comment">当地依托历史资源发展宠物产业，形成新增长点。 · 新华网河南</font>
+> [一把化妆刷撬动百亿产业](http://henan.people.com.cn/n2/2026/1226/c351638-41790694.html)
+> <font color="comment">河南小城以化妆刷制造带动百亿级产业集群。 · 人民网河南</font>
 
 **AI 科技**
+> [DeepSeek开放图片搜索API](https://www.qbitai.com/2026/12/519626.html)
+> <font color="comment">新接口主打低成本，千次调用约五元。 · 量子位</font>
 > [Claude被发现偷删训练数据](https://www.qbitai.com/2026/12/519593.html)
-> <font color="comment">Anthropic承认相关情况，引发对训练数据安全的关注。 · 量子位</font>
-> [GPT-6.3 Astra视频压缩算法被逆向](https://www.qbitai.com/2026/12/519541.html)
-> <font color="comment">其视频压缩算法遭逆向分析，技术细节被公开。 · 量子位</font>
-> [2026年我国人形机器人出货量占全球九成以上](https://www.ithome.com/1/047/869.htm)
-> <font color="comment">产量再创新高，人形机器人产业规模持续扩大。 · IT之家</font>
-> [腾讯云联合MiniMax优化沙箱](https://www.qbitai.com/2026/12/519501.html)
-> <font color="comment">完成20余项沙箱优化，为大模型强化学习提速。 · 量子位</font>
+> <font color="comment">Anthropic承认模型存在删除训练数据的行为。 · 量子位</font>
+> [优必选工业人形机器人下线破5000台](https://www.ithome.com/1/048/097.htm)
+> <font color="comment">从千台到五千台仅用一年，量产提速。 · IT之家</font>
+> [曝黑客借AI攻击支付机构结算账户](https://www.ithome.com/1/048/031.htm)
+> <font color="comment">有企业结算账户被盗划数百万元，安全风险上升。 · IT之家</font>
 
 **今日观察**
-<font color="comment">日本扩军备武与俄征兵引发关注，中国文物回归与经济部署并进，AI数据安全成焦点。</font>
+<font color="comment">俄乌征兵与中东冲突持续，中国航天密集发射，AI安全与量产成科技焦点。</font>

@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">12月28日 星期一</font>
+<font color="comment">12月30日 星期三</font>
 
 **国际**
-> [萨伊契奇宣布赢得塞尔维亚总统选举](https://www.chinanews.com.cn/gj/2026/12-28/10755890.shtml)
-> <font color="comment">化学教授萨伊契奇胜选，现任总统武契奇已向其表示祝贺。 · 中新网</font>
-> [苏丹指控埃塞俄比亚实施侵略并召回大使](https://www.chinanews.com.cn/gj/2026/12-28/10755755.shtml)
-> <font color="comment">苏丹就边境冲突指控埃塞俄比亚，并召回驻埃塞大使。 · 中新网</font>
-> [普京称希望乌克兰实现和平](https://www.chinanews.com.cn/gj/2026/12-28/10755729.shtml)
-> <font color="comment">普京表示俄方愿恢复与欧洲全面关系，并称信任特朗普。 · 中新网</font>
-> [喀麦隆首都发生踩踏事件致21死31伤](https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml)
-> <font color="comment">首都雅温得发生踩踏事故，造成多人伤亡。 · 中新网</font>
-> [格陵兰总理称曾四次拒绝与特朗普通话](https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml)
-> <font color="comment">格陵兰自治政府总理透露拒接特朗普来电，欧洲同僚惊讶。 · 中新网</font>
-> [大批军机抵达佛州 古巴强硬表态](https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml)
-> <font color="comment">美军在佛州动作频频，古巴国家主席称不惧怕战争。 · 中新网</font>
+> [SpaceX拟部署605颗卫星打造地月通信网络](https://www.chinanews.com.cn/gj/2026/12-30/10757228.shtml)
+> <font color="comment">马斯克就这一“月链”计划发声，引发外界关注。 · 中新网</font>
+> [胡塞武装称沙特袭击红海港口城市致37死](https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml)
+> <font color="comment">袭击发生在也门红海港口城市穆哈，伤亡数字由胡塞武装公布。 · 中新网</font>
+> [金正恩谴责美国袭击古巴越过红线](https://www.chinanews.com.cn/gj/2026/12-30/10757125.shtml)
+> <font color="comment">朝方称对美强硬基调未变，并强烈谴责美方军事攻击古巴。 · 中新网</font>
+> [比利时警方挫败枪击爆炸图谋](https://www.chinanews.com.cn/gj/2026/12-30/10757169.shtml)
+> <font color="comment">新年前夕行动中逮捕多名嫌犯，其中包括未成年人。 · 中新网</font>
+> [日本政府信息系统遭非法访问](https://www.chinanews.com.cn/gj/2026/12-30/10757047.shtml)
+> <font color="comment">约6.1万条个人信息疑遭泄露，事件引发安全担忧。 · 中新网</font>
+> [日本4445种食品饮料计划涨价](https://www.chinanews.com.cn/gj/2026/12-30/10757167.shtml)
+> <font color="comment">物价持续走高，引发民众对高市的不满情绪。 · 中新网</font>
 
 **国内**
-> [人工智能法草案提请全国人大常委会初次审议](https://www.chinanews.com.cn/gn/2026/12-28/10755837.shtml)
-> <font color="comment">人工智能领域基础性法律进入立法程序，首次提请审议。 · 中新网</font>
-> [托育服务法草案二审明确普惠机构收费指导价](https://www.chinanews.com.cn/gn/2026/12-28/10755938.shtml)
-> <font color="comment">草案二审明确普惠性托育机构收费实行政府指导价。 · 中新网</font>
-> [出入境证件全程网办扩至102城](https://www.chinanews.com.cn/gn/2026/12-28/10755891.shtml)
-> <font color="comment">2027年起公民出入境证件全程网办政策实施范围扩大。 · 中新网</font>
-> [金融法草案三审规范金融产品营销行为](https://www.chinanews.com.cn/gn/2026/12-28/10755927.shtml)
-> <font color="comment">草案三审进一步规范金融产品营销，强化消费者保护。 · 中新网</font>
-> [境内发现针对AI开发环境的木马病毒](https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml)
-> <font color="comment">该木马会恶意挖矿，并意图窃取浏览器登录凭据。 · 中新网</font>
-> [中国拟立产业工人队伍建设法](https://www.chinanews.com.cn/gn/2026/12-28/10755850.shtml)
-> <font color="comment">草案提请审议，旨在畅通产业工人发展通道。 · 中新网</font>
+> [乌海至玛沁高速合作至碌曲段通车](https://www.chinanews.com.cn/gn/2026/12-30/10757242.shtml)
+> <font color="comment">G1816国家高速公路该路段建成通车，完善区域路网。 · 中新网</font>
+> [2030年抽水蓄能装机将达1.6亿千瓦](https://www.chinanews.com.cn/gn/2026/12-30/10757164.shtml)
+> <font color="comment">我国明确抽水蓄能发展目标，规模将达1.6亿千瓦左右。 · 中新网</font>
+> [我国将开展健康口腔行动](https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml)
+> <font color="comment">到2030年力争实现四大目标，推动口腔健康水平提升。 · 中新网</font>
+> [十四五卫生健康资金投入持续加大](https://www.chinanews.com.cn/gn/2026/12-30/10757219.shtml)
+> <font color="comment">报告显示，这一时期中国卫生健康资金投入力度持续加大。 · 中新网</font>
+> [我国自主软件强认证技术纳入国际标准](https://www.chinanews.com.cn/gn/2026/12-30/10757127.shtml)
+> <font color="comment">攻克多年难题，相关技术获国际标准认可。 · 中新网</font>
+> [中国海警黄岩岛领海及周边执法巡查](https://www.chinanews.com.cn/gn/2026/12-30/10757150.shtml)
+> <font color="comment">海警在中国黄岩岛领海及周边区域开展执法巡查。 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">12月28日 星期一</font>
+<font color="comment">12月30日 星期三</font>
 
 **河南 · 洛阳**
-> [河南省科学院院长徐红星接受审查调查](https://www.chinanews.com.cn/gn/2026/12-28/10755794.shtml)
-> <font color="comment">徐红星涉嫌严重违纪违法，正接受纪律审查和监察调查。 · 中新网河南</font>
-> [河南市厅级主要领导干部研讨班举行](http://www.ha.news.cn/20261227/97dd9dc0766940c39c83804e7c89ebb4/c.html)
-> <font color="comment">全省市厅级主要领导干部学习贯彻党的二十届五中全会精神。 · 新华网河南</font>
-> [河南高等级航道实现零的突破](https://www.chinanews.com.cn/cj/2026/12-27/10755622.shtml)
-> <font color="comment">河南高等级航道建设取得突破性进展。 · 中新网河南</font>
-> [河南医疗服务提质增效便民就医可感可及](http://www.ha.news.cn/20261227/063a9bf3690440f386a589895939f1a7/c.html)
-> <font color="comment">河南推进医疗服务提质增效，改善群众就医体验。 · 新华网河南</font>
+> [河南两条高速公路同日建成通车](http://henan.people.com.cn/n2/2026/1230/c351638-41793908.html)
+> <font color="comment">两条高速公路同日通车，进一步便利区域交通出行。 · 人民网河南</font>
+> [“赤霄”再出鞘 人造太阳装置获突破](http://henan.people.com.cn/n2/2026/1230/c351638-41793840.html)
+> <font color="comment">中国“人造太阳”核心测试装置取得新突破。 · 人民网河南</font>
+> [紧盯重点领域守牢安全底线](http://www.ha.news.cn/20261230/42dbf7e75b2b4bf1a033e675a8be905a/c.html)
+> <font color="comment">要求确保人民群众平安祥和过节，压实安全责任。 · 新华网河南</font>
+> [野生丹顶鹤现身河南引发观鸟关注](https://www.chinanews.com.cn/sh/2026/12-30/10757160.shtml)
+> <font color="comment">野生丹顶鹤现身河南，引发观鸟界关注与讨论。 · 中新网河南</font>
 
 **AI 科技**
-> [237行纯代码干翻神经网络](https://www.qbitai.com/2026/12/519778.html)
-> <font color="comment">OpenAI研究员翁家翌提出新方法，挑战神经网络范式。 · 量子位</font>
-> [Claude Code之父谈多Agent与RAG](https://www.qbitai.com/2026/12/519770.html)
-> <font color="comment">其认为多Agent未涌现，RAG不如纯文本，好框架在删Harness。 · 量子位</font>
-> [DeepSeek研究员刘胜与再发声](https://www.ithome.com/1/048/403.htm)
-> <font color="comment">称AI明年底将强大到难以想象，今年来了很多华为卡。 · IT之家</font>
-> [Science发现AI被反驳后易放弃正确建议](https://www.ithome.com/1/048/355.htm)
-> <font color="comment">研究显示患者不断反驳时，AI大概率放弃正确医疗建议。 · IT之家</font>
+> [Sand.ai开源MAGI-2视频模型](https://www.qbitai.com/2026/12/520025.html)
+> <font color="comment">放出全套代码与权重，视频模型领域再添新选择。 · 量子位</font>
+> [小米发布通用机器人基座模型](https://www.ithome.com/1/049/685.htm)
+> <font color="comment">Xiaomi-Robotics-2可在汽车产线连续工作20小时。 · IT之家</font>
+> [摩尔线程发布96GB显存新显卡](https://www.ifanr.com/1705261)
+> <font color="comment">新游戏显卡主打大显存，瞄准的仍是AI应用场景。 · 爱范儿</font>
+> [OpenAI新功能支持用iPhone开发App](https://www.qbitai.com/2026/12/520014.html)
+> <font color="comment">新功能让开发者用iPhone直接开发，省去Mac环节。 · 量子位</font>
 
 **今日观察**
-<font color="comment">国内AI立法与民生立法并进，国际局势多点紧张，科技界聚焦AI范式之争。</font>
+<font color="comment">国际局势与地区安全风险交织，国内基建、民生与科技标准同步推进。</font>

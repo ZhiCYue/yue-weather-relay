@@ -1,58 +1,58 @@
 # 早间新闻
-<font color="comment">1月1日 星期五</font>
+<font color="comment">1月2日 星期六</font>
 
 **国际**
-> [特朗普：正努力帮助滞留古巴的美国公民离开](https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml)
-> <font color="comment">美方称正协调相关安排，帮助滞留人员尽快离境。 · 中新网</font>
-> [古巴国家主席就古美对话最新发声](https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml)
-> <font color="comment">古巴领导人就两国对话进程表明立场与关切。 · 中新网</font>
-> [全球相继迎接2027年](https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml)
-> <font color="comment">多地以气球、钟声和彩纸等活动跨年迎新。 · 中新网</font>
-> [2027年度前瞻：国际时事五大看点](https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml)
-> <font color="comment">梳理新一年国际局势的关键议题与走向。 · 中新网</font>
-> [美国30年期贷款利率升至7.25%](https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml)
-> <font color="comment">创六周来最高值，反映融资成本继续走高。 · 中新网</font>
-> [国际媒体热议习近平主席新年贺词](https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml)
-> <font color="comment">外媒关注贺词传递的中华文化魅力与信号。 · 中新网</font>
+> [美以对伊朗发动新一轮军事打击](https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml)
+> <font color="comment">以军同步打击伊朗军事设施，伊朗称将有力回击。 · 中新网</font>
+> [伊朗福尔多核设施遭美以袭击](https://www.chinanews.com.cn/gj/2027/01-02/10758884.shtml)
+> <font color="comment">伊朗媒体披露核设施遇袭，地区冲突进一步升级。 · 中新网</font>
+> [伊朗称打击中东多国美军基地](https://www.chinanews.com.cn/gj/2027/01-02/10758897.shtml)
+> <font color="comment">伊朗宣布对多国美军基地实施打击，回应美以行动。 · 中新网</font>
+> [美媒称以方认为伊朗最高领袖已身亡](https://www.chinanews.com.cn/gj/2027/01-02/10758882.shtml)
+> <font color="comment">报道称以色列方面判断穆杰塔巴·哈梅内伊已身亡。 · 中新网</font>
+> [伊朗高级顾问贾利利及家人遭袭身亡](https://www.chinanews.com.cn/gj/2027/01-02/10758889.shtml)
+> <font color="comment">亲属证实伊斯兰革命领袖高级顾问贾利利遇袭身亡。 · 中新网</font>
+> [法国跨年夜篝火活动爆炸致30余人伤](https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml)
+> <font color="comment">法国北部跨年夜篝火活动发生爆炸，多人受伤。 · 中新网</font>
 
 **国内**
-> [习近平新年贺词里的好日子](https://www.chinanews.com.cn/gn/2027/01-01/10758443.shtml)
-> <font color="comment">从一盏灯到人间烟火，解读贺词中的民生关切。 · 中新网</font>
-> [习近平向瑞士新任联邦主席卡西斯致贺电](https://www.chinanews.com.cn/gn/2027/01-01/10758366.shtml)
-> <font color="comment">就瑞士联邦主席履新表达祝贺与友好意愿。 · 中新网</font>
-> [天安门广场举行新年首场升旗仪式](https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml)
-> <font color="comment">元旦清晨举行升旗，民众到场祝福祖国。 · 中新网</font>
-> [医疗保障法今天正式施行](https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml)
-> <font color="comment">新法落地，将影响群众就医保障相关权益。 · 中新网</font>
-> [前瞻2027：党的二十一大召开](https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml)
-> <font color="comment">今年将召开党的二十一大，人民军队迎建军百年。 · 中新网</font>
-> [这一年，中国的航天答卷](https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml)
-> <font color="comment">回顾年度航天任务进展与成果。 · 中新网</font>
+> [习近平同乌兹别克斯坦总统互致贺电](https://www.chinanews.com.cn/gn/2027/01-02/10758943.shtml)
+> <font color="comment">两国元首就中乌建交35周年互致贺电。 · 中新网</font>
+> [习近平新年贺词引发热烈反响](https://www.chinanews.com.cn/gn/2027/01-02/10758883.shtml)
+> <font color="comment">各界表示团结一心拼搏进取，走好新的长征路。 · 中新网</font>
+> [宋涛致台湾同胞新年寄语](https://www.chinanews.com.cn/gn/2027/01-02/10758875.shtml)
+> <font color="comment">寄语台湾同胞乘势而上、阔步向前。 · 中新网</font>
+> [西藏阿里记录到雪豹等物种繁殖](https://www.chinanews.com.cn/gn/2027/01-02/10758851.shtml)
+> <font color="comment">集中记录到雪豹、猞猁等顶级食肉物种种群繁殖。 · 中新网</font>
+> [习近平牵挂的甘肃会宁受灾群众过新年](https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml)
+> <font color="comment">会宁受灾群众在新年里过上暖乎乎的日子。 · 中新网</font>
+> [新年贺词为何提到平陆运河](https://www.chinanews.com.cn/gn/2027/01-02/10758880.shtml)
+> <font color="comment">解读新年贺词提及平陆运河工程的原因。 · 中新网</font>
 
 <!-- message-break -->
 
 # 本地 · 科技
-<font color="comment">1月1日 星期五</font>
+<font color="comment">1月2日 星期六</font>
 
 **河南 · 洛阳**
-> [安阳举办新年甲骨文字揭晓盛典](https://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215315.shtml#nextpage)
-> <font color="comment">2027年新年甲骨文字在安阳正式揭晓。 · 中新网河南</font>
-> [兴当选2027年新年甲骨文字](https://www.chinanews.com.cn/cul/2026/12-31/10757774.shtml)
-> <font color="comment">年度甲骨文字评选结果公布，寓意引发关注。 · 中新网河南</font>
-> [2026河南体育十大新闻揭晓](http://www.ha.news.cn/20270101/3e152724b84040e9a2d44e161b873f2c/c.html)
-> <font color="comment">盘点过去一年河南体育领域的重要事件。 · 新华网河南</font>
-> [2026年河南省最美医务工作者名单揭晓](http://www.ha.news.cn/20270101/cd30879c99704f08bdf5000547a9bf24/c.html)
-> <font color="comment">一批医务工作者获评年度最美称号。 · 新华网河南</font>
+> [河南推动一季度经济发展良好开局](http://henan.people.com.cn/n2/2027/0102/c351638-41796763.html)
+> <font color="comment">河南部署一季度经济工作，力争实现良好开局。 · 人民网河南</font>
+> [河南各地多彩活动喜迎2027年](https://www.chinanews.com.cn/tp/2027/01-01/10758542.shtml)
+> <font color="comment">河南多地举办多彩活动，欢乐迎接新年。 · 中新网河南</font>
+> [开封景区以胡辣汤迎客](https://www.chinanews.com.cn/tp/2027/01-01/10758583.shtml)
+> <font color="comment">新年首日，开封景区用胡辣汤迎接游客。 · 中新网河南</font>
+> [郑州民众博物馆里共度跨年夜](https://www.chinanews.com.cn/tp/2027/01-01/10758373.shtml)
+> <font color="comment">郑州观众在博物馆中度过跨年夜。 · 中新网河南</font>
 
 **AI 科技**
-> [Manifold AI获超3亿元A1轮融资](https://www.qbitai.com/2026/12/520317.html)
-> <font color="comment">将用于构建国产具身智能平台Astra。 · 量子位</font>
-> [百曜科技发布生命科学智能体Halo](https://www.qbitai.com/2026/12/520306.html)
-> <font color="comment">该研发智能体在国际双榜取得SOTA表现。 · 量子位</font>
-> [特斯拉第三代擎天柱秀拧螺栓绝活](https://www.ithome.com/1/050/738.htm)
-> <font color="comment">灵巧手部动作刷屏，展示精细操作能力。 · IT之家</font>
-> [马斯克：Grok 5几乎每天都在进化](https://www.ithome.com/1/050/731.htm)
-> <font color="comment">称通往全球第一AI的路径已清晰。 · IT之家</font>
+> [AI录音设备厂商Plaud确认数据泄露](https://www.ithome.com/1/050/952.htm)
+> <font color="comment">部分用户转写与摘要内容被访问，数据安全受关注。 · IT之家</font>
+> [马斯克杨立昆共识：大模型难实时控机器人](https://www.ithome.com/1/050/945.htm)
+> <font color="comment">两人罕见一致认为没有大模型能实时控制机器人。 · IT之家</font>
+> [日立索尼等联手培养日本芯片设计人才](https://www.ithome.com/1/050/939.htm)
+> <font color="comment">力争十年培养超6600名芯片设计人才。 · IT之家</font>
+> [印度首富阿达尼布局AI模型与算力](https://www.ithome.com/1/050/935.htm)
+> <font color="comment">在千亿美元数据中心之外，进一步押注AI模型和算力。 · IT之家</font>
 
 **今日观察**
-<font color="comment">新年贺词与跨年迎新交织，医保新法施行、国际局势与AI进展同受关注。</font>
+<font color="comment">美以与伊朗冲突急剧升级，中国新年贺词凝聚共识，河南迎新年活动丰富。</font>
